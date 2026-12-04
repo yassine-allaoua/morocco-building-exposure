@@ -1,0 +1,24 @@
+iso,source,id,action,height_m,storeys,name,note
+MA-06-141-0103,gob,8C5JH9P9+H397,nonres,,,Twin Center East (Kenzi Tower Hotel),set non-residential by hand
+MA-06-141-0103,gob,8C5JH9P8+HW73,nonres,,,Twin Center West,set non-residential by hand
+MA-06-141-0107,gob,8C5JH9WR+J28G,nonres,,,Hotel Golden Tulip Farah,set non-residential by hand
+MA-06-141-0107,gob,8C5JH9WQ+CW48,nonres,,,Hotel Golden Tulip Farah,set non-residential by hand
+MA-06-141-0131,gob,8C5JH86Q+P8W5,nonres,,,CIMR Tower (CFC),set non-residential by hand
+MA-06-141-0107,gob,8C5JH9WR+X2MR,nonres,,,Tour Atlas,set non-residential by hand
+MA-04-421-0106,gob,8C5MX5R7+C95R,nonres,,,Sofitel Rabat Jardin des Roses,set non-residential by hand
+MA-06-141-0107,gob,8C5JJ95F+HP76,nonres,,,Ivoire,set non-residential by hand
+MA-06-141-0107,gob,8C5JJ95F+GR59,nonres,,,Ivoire,set non-residential by hand
+MA-06-141-0107,gob,8C5JJ95G+9GP3,nonres,,,Crystal 2,set non-residential by hand
+MA-04-421-0105,ours2,8CIC1,nonres,,,Hotel Balima,set non-residential by hand
+MA-06-141-0107,gob,8C5JJ95G+WFX8,tower,64.0,6.0,Oceanes 1,"height set by hand (6 storeys = the top storey band, over 22 m)"
+MA-06-141-0107,gob,8C5JJ95G+W98P,tower,64.0,6.0,Oceanes 1,"height set by hand (6 storeys = the top storey band, over 22 m)"
+MA-06-141-0107,gob,8C5JJ95G+QMF8,tower,64.0,6.0,Oceanes 2,"height set by hand (6 storeys = the top storey band, over 22 m)"
+MA-06-141-0107,gob,8C5JJ95G+P8GC,tower,40.0,6.0,Oceanes 3,"height set by hand (6 storeys = the top storey band, over 22 m)"
+MA-06-141-0107,ours2,8CJME,tower,40.0,6.0,Oceanes 3,"height set by hand (6 storeys = the top storey band, over 22 m)"
+MA-06-141-0107,gob,8C5JJ95F+XP42,tower,60.0,6.0,Turquoise 3,"height set by hand (6 storeys = the top storey band, over 22 m)"
+MA-06-141-0131,ms,Morocco_033112303_177680,tower,48.0,6.0,Les Tours Vegetales #1,"height set by hand (6 storeys = the top storey band, over 22 m)"
+MA-06-141-0131,ms,Morocco_033112303_76645,tower,48.0,6.0,Les Tours Vegetales #2,"height set by hand (6 storeys = the top storey band, over 22 m)"
+MA-06-141-0131,gob,8C5JH85W+VCWR,tower,48.0,6.0,Les Tours Vegetales #3,"height set by hand (6 storeys = the top storey band, over 22 m)"
+MA-06-141-0131,ms,Morocco_033112303_189283,tower,48.0,6.0,Les Tours Vegetales #4,"height set by hand (6 storeys = the top storey band, over 22 m)"
+MA-06-141-0103,gob,8C5JH9P8+RWQ5,nonres,,,"Twin Center West (roof outline, displaced north by the lean in the image)","roof outline of the tower, shifted north by the lean in the image; set non-residential by hand"
+MA-06-141-0103,gob,8C5JH9P9+R4Q8,nonres,,,"Twin Center East (roof outline, displaced north by the lean in the image)","roof outline of the tower, shifted north by the lean in the image; set non-residential by hand"

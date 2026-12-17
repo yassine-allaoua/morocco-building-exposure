@@ -2,8 +2,8 @@
 
 **[Open the map viewer](https://morocco-building-exposure.pages.dev/)**: every building of the 961 communes of the study zone, in 2D and 3D (password protected).
 
-This repository holds the code behind the results of *From census tables to individual buildings: artificial intelligence and
-deep-learning image features for seismic exposure in Morocco* (article in review; its reference is added here on publication).
+This repository holds the code behind the results of *From census tables to individual buildings: seismic exposure in Morocco
+using satellite imagery and artificial intelligence* (article in review; its reference is added here on publication).
 For every building of the study zone
 (961 communes), the model estimates the wall material group, the building type, the storeys, the homes, the age group and the code
 level from open building outlines, census tables, global layers, OpenStreetMap and satellite imagery. The data are on Zenodo
@@ -195,13 +195,13 @@ Wealth Index (Chi et al. 2022), CC BY-NC 4.0; Copernicus DEM; census tables of t
 ```bibtex
 @dataset{allaoua_exposure_data,
   author    = {Allaoua, Yassine},
-  title     = {From census tables to individual buildings: artificial intelligence and deep-learning image features for seismic exposure in Morocco (data)},
+  title     = {From census tables to individual buildings: seismic exposure in Morocco using satellite imagery and artificial intelligence (data)},
   publisher = {Zenodo},
   doi       = {10.5281/zenodo.24805838}
 }
 @software{allaoua_exposure_code,
   author    = {Allaoua, Yassine},
-  title     = {From census tables to individual buildings: artificial intelligence and deep-learning image features for seismic exposure in Morocco (code)},
+  title     = {From census tables to individual buildings: seismic exposure in Morocco using satellite imagery and artificial intelligence (code)},
   publisher = {Zenodo},
   doi       = {10.5281/zenodo.24806864}
 }

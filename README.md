@@ -53,13 +53,17 @@ the national attributes with the heights of the added tiles (they cover communes
 The record also holds every building of the study zone ready to use, in one GeoPackage per province (EPSG:4326, 10 to 255 MB
 each). No code is needed:
 
-1. Find the commune in `data/communes.csv`. The first nine characters of its code give the province file: Toulal, `MA-03-061-0107`,
-   is in `buildings_MA-03-061_Meknes.gpkg`. The table `ready_files_check.csv` of the record gives the file of every commune.
-2. Download that file from the record (https://doi.org/10.5281/zenodo.24805838). If the record also holds the file of the same
-   name ending in `_odbl.gpkg`, download it as well: it holds the outlines that come from OpenStreetMap or Microsoft (ODbL 1.0),
-   which the main file cannot hold.
-3. Open the file in QGIS, or with `geopandas.read_file`. Keep one commune with the filter `"commune" = 'Toulal'`. To draw the
-   OpenStreetMap and Microsoft buildings, join the two files on `building_key`.
+1. Choose the area: one or several communes, a whole city, province or region, or a bounding box. `data/communes.csv` lists the
+   961 communes with their province and region, the province file that holds each one (`file`, and `odbl_file` when the province
+   also has OpenStreetMap or Microsoft outlines) and the commune's extent (`min_lon`, `min_lat`, `max_lon`, `max_lat`, EPSG:4326).
+   For a bounding box, take the communes whose extent overlaps the box. A city can be several communes, and some commune names
+   exist in several provinces: check the province column.
+2. Download the files named in `file` and `odbl_file` for those communes from the record (https://doi.org/10.5281/zenodo.24805838).
+   The `_odbl` file holds the outlines that come from OpenStreetMap or Microsoft (ODbL 1.0), which the main file cannot hold.
+3. Open the files in QGIS, or with `geopandas.read_file`. Keep your communes with a filter on `iso` (or `commune`), or your box
+   with `geopandas.read_file(file, bbox=(min_lon, min_lat, max_lon, max_lat))` or the QGIS Clip tool. To draw the OpenStreetMap
+   and Microsoft buildings, join the two files on `building_key` (for a box, select them in the `_odbl` file, which holds their
+   outline and centre point).
 
 Each row is one outline: commune, province and region; building type and its name; wall material group (earthen or stone,
 concrete, other); storeys; homes (census dwellings placed in the building); code level; GlobalBuildingAtlas height; centre point,
@@ -68,27 +72,28 @@ count as buildings (`type_name` says which). `README_ready_files.md` in the reco
 CC BY-NC 4.0, Google Open Buildings outlines CC BY 4.0, GlobalBuildingAtlas outlines CC BY-NC 4.0, OpenStreetMap and Microsoft
 outlines ODbL 1.0.
 
-With an AI agent that can run Python and reach the internet, copy the text below and replace `<PLACE>` with a commune, city,
-province or region of the study zone:
+With an AI agent that can run Python and reach the internet, copy the text below and replace `<AREA>` with communes, a city,
+a province, a region or a bounding box (min_lon, min_lat, max_lon, max_lat) in the study zone:
 
 ```text
-Get the per-building exposure data of <PLACE> (Morocco). Use Python in a new folder.
+Get the per-building exposure data of <AREA> (Morocco). Use Python in a new folder.
 1. Read data/communes.csv of https://github.com/yassine-allaoua/morocco-building-exposure (columns iso, commune, province,
-   region) and find the communes of <PLACE>: a city can be several communes, and some names exist in several provinces. Show me
-   the matches with their province and wait for my confirmation. If <PLACE> is not listed, it is outside the study zone: say so
-   and stop.
-2. From the record https://doi.org/10.5281/zenodo.24805838 (file list: https://zenodo.org/api/records/24805838), download for
-   each province the file buildings_<first nine characters of iso>_<province>.gpkg and, if it exists, the file of the same name
-   ending in _odbl.gpkg.
-3. Read layer buildings and keep the chosen communes (column iso). Give the rows without an outline the outline of the _odbl
-   file (layer odbl_outlines), joining on building_key. Write one GeoPackage (layer buildings) and one CSV without the outline.
+   region, file, odbl_file, min_lon, min_lat, max_lon, max_lat). If <AREA> is names, find their communes: a city can be several
+   communes, and some names exist in several provinces. If <AREA> is a bounding box, take the communes whose extent overlaps it.
+   Show me the communes with their province and wait for my confirmation. If none is found, <AREA> is outside the study zone:
+   say so and stop.
+2. From the record https://doi.org/10.5281/zenodo.24805838 (file list: https://zenodo.org/api/records/24805838), download the
+   files named in the columns file and odbl_file (when not empty) of those communes.
+3. Read layer buildings of each file and keep the chosen communes (column iso). Give the rows without an outline the outline,
+   centre point and area of the _odbl file (layer odbl_outlines), joining on building_key. For a bounding box, then keep the
+   buildings whose outline intersects the box. Write one GeoPackage (layer buildings) and one CSV without the outline.
 4. Tell me the licences (README_ready_files.md of the record) and how to cite the record and the article.
 ```
 
 The codes in the results (types, code levels) are explained under [Codes in the data and the logs](#codes-in-the-data-and-the-logs).
-`data/communes.csv` gives the HCP commune code, the commune name of the record and the province and region names of the HCP 2024
-legal population table. For the other per-building columns (age group, the frame columns) and to re-run the code, use the zips
-above and `assemble_record.py`.
+In `data/communes.csv`, the commune code and the province and region names come from the HCP 2024 legal population table and the
+commune name from the record; `folder` is the folder of the record's zips that holds the commune. For the other per-building
+columns (age group, the frame columns) and to re-run the code, use the zips above and `assemble_record.py`.
 
 ## Run the code
 

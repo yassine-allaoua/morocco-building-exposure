@@ -1,0 +1,962 @@
+iso,commune,province,region,folder
+MA-03-061-0101,Meknès,Préfecture de Meknès,Fès-Meknès,table8/base
+MA-03-061-0103,Al Machouar-Stinia,Préfecture de Meknès,Fès-Meknès,zone
+MA-03-061-0105,Boufakrane,Préfecture de Meknès,Fès-Meknès,zone
+MA-03-061-0107,Toulal,Préfecture de Meknès,Fès-Meknès,zone
+MA-03-061-0305,Ain Orma,Préfecture de Meknès,Fès-Meknès,zone
+MA-03-061-0307,Ait Ouallal,Préfecture de Meknès,Fès-Meknès,zone
+MA-03-061-0503,Majjate,Préfecture de Meknès,Fès-Meknès,zone
+MA-03-061-0509,Sidi Slimane Moul Al Kifane,Préfecture de Meknès,Fès-Meknès,zone
+MA-03-131-0311,Guigou,Province de Boulemane,Fès-Meknès,zone
+MA-03-171-0101,Agourai,Province d'El Hajeb,Fès-Meknès,zone
+MA-03-171-0105,El Hajeb,Province d'El Hajeb,Fès-Meknès,zone
+MA-03-171-0301,Ait Ouikhalfen,Province d'El Hajeb,Fès-Meknès,zone
+MA-03-171-0303,Ait Yaazem,Province d'El Hajeb,Fès-Meknès,zone
+MA-03-171-0305,Jahjouh,Province d'El Hajeb,Fès-Meknès,zone
+MA-03-171-0307,Ras Ijerri,Province d'El Hajeb,Fès-Meknès,zone
+MA-03-171-0309,Tamchachate,Province d'El Hajeb,Fès-Meknès,zone
+MA-03-171-0503,Ait Harz Allah,Province d'El Hajeb,Fès-Meknès,zone
+MA-03-171-0701,Ait Bourzouine,Province d'El Hajeb,Fès-Meknès,zone
+MA-03-171-0703,Ait Naamane,Province d'El Hajeb,Fès-Meknès,zone
+MA-03-171-0705,Iqaddar,Province d'El Hajeb,Fès-Meknès,zone
+MA-03-271-0101,Azrou,Province d'Ifrane,Fès-Meknès,zone
+MA-03-271-0103,Ifrane,Province d'Ifrane,Fès-Meknès,zone
+MA-03-271-0105,Dayat-Aoua,Province d'Ifrane,Fès-Meknès,zone
+MA-03-271-0107,Tizguite,Province d'Ifrane,Fès-Meknès,zone
+MA-03-271-0301,Ain Leuh,Province d'Ifrane,Fès-Meknès,zone
+MA-03-271-0303,Ben Smim,Province d'Ifrane,Fès-Meknès,zone
+MA-03-271-0305,Oued Ifrane,Province d'Ifrane,Fès-Meknès,zone
+MA-03-271-0307,Sidi El Makhfi,Province d'Ifrane,Fès-Meknès,zone
+MA-03-271-0309,Tigrigra,Province d'Ifrane,Fès-Meknès,zone
+MA-03-271-0311,Timahdite,Province d'Ifrane,Fès-Meknès,zone
+MA-04-291-0101,Khémisset,Province de Khémisset,Rabat-Salé-Kénitra,zone
+MA-04-291-0103,Rommani,Province de Khémisset,Rabat-Salé-Kénitra,zone
+MA-04-291-0105,Tiflet,Province de Khémisset,Rabat-Salé-Kénitra,table8/base
+MA-04-291-0117,Sidi Allal El Bahraoui,Province de Khémisset,Rabat-Salé-Kénitra,zone
+MA-04-291-0301,Ait Mimoune,Province de Khémisset,Rabat-Salé-Kénitra,zone
+MA-04-291-0303,Ait Ouribel,Province de Khémisset,Rabat-Salé-Kénitra,zone
+MA-04-291-0305,Ait Siberne,Province de Khémisset,Rabat-Salé-Kénitra,zone
+MA-04-291-0307,Ait Yadine,Province de Khémisset,Rabat-Salé-Kénitra,zone
+MA-04-291-0311,Majmaa Tolba,Province de Khémisset,Rabat-Salé-Kénitra,zone
+MA-04-291-0315,Sidi Allal Lamsadder,Province de Khémisset,Rabat-Salé-Kénitra,zone
+MA-04-291-0317,Sidi El Rhandour,Province de Khémisset,Rabat-Salé-Kénitra,zone
+MA-04-291-0501,Ait Ichou,Province de Khémisset,Rabat-Salé-Kénitra,zone
+MA-04-291-0503,Ait Ikkou,Province de Khémisset,Rabat-Salé-Kénitra,zone
+MA-04-291-0505,Bouqachmir,Province de Khémisset,Rabat-Salé-Kénitra,zone
+MA-04-291-0507,Houderrane,Province de Khémisset,Rabat-Salé-Kénitra,zone
+MA-04-291-0509,Maaziz,Province de Khémisset,Rabat-Salé-Kénitra,zone
+MA-04-291-0511,Oulmes,Province de Khémisset,Rabat-Salé-Kénitra,table8/base
+MA-04-291-0513,Tiddas,Province de Khémisset,Rabat-Salé-Kénitra,zone
+MA-04-291-0701,Ain Sbit,Province de Khémisset,Rabat-Salé-Kénitra,zone
+MA-04-291-0705,Brachoua,Province de Khémisset,Rabat-Salé-Kénitra,zone
+MA-04-291-0707,Ezzhiliga,Province de Khémisset,Rabat-Salé-Kénitra,zone
+MA-04-291-0709,Jemaat Moul Blad,Province de Khémisset,Rabat-Salé-Kénitra,zone
+MA-04-291-0711,Laghoualem,Province de Khémisset,Rabat-Salé-Kénitra,zone
+MA-04-291-0713,Marchouch,Province de Khémisset,Rabat-Salé-Kénitra,zone
+MA-04-291-0715,My Driss Aghbal,Province de Khémisset,Rabat-Salé-Kénitra,zone
+MA-04-291-0902,Ain Johra-Sidi Boukhalkhal,Province de Khémisset,Rabat-Salé-Kénitra,zone
+MA-04-291-0903,Ait Belkacem,Province de Khémisset,Rabat-Salé-Kénitra,zone
+MA-04-291-0905,Ait Bouyahia El Hajjama,Province de Khémisset,Rabat-Salé-Kénitra,zone
+MA-04-291-0907,Ait Malek,Province de Khémisset,Rabat-Salé-Kénitra,zone
+MA-04-291-0909,Khemis Sidi Yahya,Province de Khémisset,Rabat-Salé-Kénitra,zone
+MA-04-291-0911,M'qam Tolba,Province de Khémisset,Rabat-Salé-Kénitra,zone
+MA-04-291-0913,Sidi Abderrazak,Province de Khémisset,Rabat-Salé-Kénitra,zone
+MA-04-291-0919,Ait Ali Ou Lahcen,Province de Khémisset,Rabat-Salé-Kénitra,zone
+MA-04-421-0101,Agdal Riyad,Préfecture de Rabat,Rabat-Salé-Kénitra,zone
+MA-04-421-0103,El Youssoufia,Préfecture de Rabat,Rabat-Salé-Kénitra,zone
+MA-04-421-0105,Hassan,Préfecture de Rabat,Rabat-Salé-Kénitra,zone
+MA-04-421-0106,Souissi,Préfecture de Rabat,Rabat-Salé-Kénitra,zone
+MA-04-421-0107,Touarga,Préfecture de Rabat,Rabat-Salé-Kénitra,zone
+MA-04-421-0109,Yacoub El Mansour,Préfecture de Rabat,Rabat-Salé-Kénitra,zone
+MA-04-441-0103,Bab Lamrissa,Préfecture de Salé,Rabat-Salé-Kénitra,zone
+MA-04-441-0105,Bettana,Préfecture de Salé,Rabat-Salé-Kénitra,zone
+MA-04-441-0106,Hssaine,Préfecture de Salé,Rabat-Salé-Kénitra,zone
+MA-04-441-0107,Layayda,Préfecture de Salé,Rabat-Salé-Kénitra,zone
+MA-04-441-0108,Sidi Bouknadel,Préfecture de Salé,Rabat-Salé-Kénitra,zone
+MA-04-441-0109,Tabriquet,Préfecture de Salé,Rabat-Salé-Kénitra,zone
+MA-04-441-0111,Shoul,Préfecture de Salé,Rabat-Salé-Kénitra,zone
+MA-04-441-0113,Ameur,Préfecture de Salé,Rabat-Salé-Kénitra,zone
+MA-04-501-0101,Ain El Aouda,Préfecture de Skhirate-Témara,Rabat-Salé-Kénitra,zone
+MA-04-501-0103,Harhoura,Préfecture de Skhirate-Témara,Rabat-Salé-Kénitra,zone
+MA-04-501-0105,Skhirate,Préfecture de Skhirate-Témara,Rabat-Salé-Kénitra,zone
+MA-04-501-0107,Témara,Préfecture de Skhirate-Témara,Rabat-Salé-Kénitra,zone
+MA-04-501-0109,Ain Attig,Préfecture de Skhirate-Témara,Rabat-Salé-Kénitra,zone
+MA-04-501-0301,El Menzeh,Préfecture de Skhirate-Témara,Rabat-Salé-Kénitra,zone
+MA-04-501-0303,Oumazza,Préfecture de Skhirate-Témara,Rabat-Salé-Kénitra,zone
+MA-04-501-0311,Sidi Yahya Zaer,Préfecture de Skhirate-Témara,Rabat-Salé-Kénitra,zone
+MA-04-501-0503,Mers El Kheir,Préfecture de Skhirate-Témara,Rabat-Salé-Kénitra,zone
+MA-04-501-0505,Sabbah,Préfecture de Skhirate-Témara,Rabat-Salé-Kénitra,zone
+MA-05-081-0101,Azilal,Province d'Azilal,Béni Mellal-Khénifra,zone
+MA-05-081-0103,Demnate,Province d'Azilal,Béni Mellal-Khénifra,zone
+MA-05-081-0301,Agoudi N'lkhair,Province d'Azilal,Béni Mellal-Khénifra,zone
+MA-05-081-0303,Ait Abbas,Province d'Azilal,Béni Mellal-Khénifra,zone
+MA-05-081-0305,Ait Bou Oulli,Province d'Azilal,Béni Mellal-Khénifra,zone
+MA-05-081-0307,Ait M'hamed,Province d'Azilal,Béni Mellal-Khénifra,zone
+MA-05-081-0309,Tabant,Province d'Azilal,Béni Mellal-Khénifra,zone
+MA-05-081-0311,Tamda Noumercid,Province d'Azilal,Béni Mellal-Khénifra,zone
+MA-05-081-0501,Ait Taguella,Province d'Azilal,Béni Mellal-Khénifra,zone
+MA-05-081-0505,Bni Hassane,Province d'Azilal,Béni Mellal-Khénifra,zone
+MA-05-081-0507,Bzou,Province d'Azilal,Béni Mellal-Khénifra,zone
+MA-05-081-0509,Foum Jemaa,Province d'Azilal,Béni Mellal-Khénifra,table8/base
+MA-05-081-0511,Moulay Aissa Ben Driss,Province d'Azilal,Béni Mellal-Khénifra,zone
+MA-05-081-0513,Rfala,Province d'Azilal,Béni Mellal-Khénifra,zone
+MA-05-081-0515,Tabia,Province d'Azilal,Béni Mellal-Khénifra,zone
+MA-05-081-0517,Tanant,Province d'Azilal,Béni Mellal-Khénifra,zone
+MA-05-081-0519,Taounza,Province d'Azilal,Béni Mellal-Khénifra,zone
+MA-05-081-0521,Tisqi,Province d'Azilal,Béni Mellal-Khénifra,zone
+MA-05-081-0907,Ait Ouqabli,Province d'Azilal,Béni Mellal-Khénifra,zone
+MA-05-081-0909,Anergui,Province d'Azilal,Béni Mellal-Khénifra,zone
+MA-05-081-0911,Bin El Ouidane,Province d'Azilal,Béni Mellal-Khénifra,zone
+MA-05-081-0913,Isseksi,Province d'Azilal,Béni Mellal-Khénifra,zone
+MA-05-081-0915,Ouaouizeght,Province d'Azilal,Béni Mellal-Khénifra,zone
+MA-05-081-0919,Tagleft,Province d'Azilal,Béni Mellal-Khénifra,zone
+MA-05-081-0921,Tiffert N'ait Hamza,Province d'Azilal,Béni Mellal-Khénifra,zone
+MA-05-081-0923,Tilougguite,Province d'Azilal,Béni Mellal-Khénifra,zone
+MA-05-081-1101,Afourar,Province d'Azilal,Béni Mellal-Khénifra,zone
+MA-05-081-1103,Bni A'yat,Province d'Azilal,Béni Mellal-Khénifra,zone
+MA-05-081-1105,Ait Ouaarda,Province d'Azilal,Béni Mellal-Khénifra,zone
+MA-05-081-1125,Timoulilt,Province d'Azilal,Béni Mellal-Khénifra,zone
+MA-05-081-1305,Ait Oumdis,Province d'Azilal,Béni Mellal-Khénifra,zone
+MA-05-081-1307,Ait Tamlil,Province d'Azilal,Béni Mellal-Khénifra,zone
+MA-05-081-1309,Anzou,Province d'Azilal,Béni Mellal-Khénifra,zone
+MA-05-081-1317,Sidi Yacoub,Province d'Azilal,Béni Mellal-Khénifra,zone
+MA-05-081-1319,Tidili Fetouaka,Province d'Azilal,Béni Mellal-Khénifra,zone
+MA-05-081-1501,Ait Blal,Province d'Azilal,Béni Mellal-Khénifra,zone
+MA-05-081-1503,Ait Majden,Province d'Azilal,Béni Mellal-Khénifra,zone
+MA-05-081-1511,Imlil,Province d'Azilal,Béni Mellal-Khénifra,zone
+MA-05-081-1513,Ouaoula,Province d'Azilal,Béni Mellal-Khénifra,zone
+MA-05-081-1515,Sidi Boulkhalf,Province d'Azilal,Béni Mellal-Khénifra,zone
+MA-05-081-1521,Tifni,Province d'Azilal,Béni Mellal-Khénifra,zone
+MA-05-091-0101,Béni Mellal,Province de Béni Mellal,Béni Mellal-Khénifra,zone
+MA-05-091-0103,El Ksiba,Province de Béni Mellal,Béni Mellal-Khénifra,zone
+MA-05-091-0107,Kasba Tadla,Province de Béni Mellal,Béni Mellal-Khénifra,zone
+MA-05-091-0113,Zaouiat Cheikh,Province de Béni Mellal,Béni Mellal-Khénifra,zone
+MA-05-091-0301,Foum Oudi,Province de Béni Mellal,Béni Mellal-Khénifra,zone
+MA-05-091-0303,Ouled Gnaou,Province de Béni Mellal,Béni Mellal-Khénifra,zone
+MA-05-091-0305,Ouled M'barek,Province de Béni Mellal,Béni Mellal-Khénifra,zone
+MA-05-091-0307,Ouled Yaich,Province de Béni Mellal,Béni Mellal-Khénifra,zone
+MA-05-091-0309,Sidi Jaber,Province de Béni Mellal,Béni Mellal-Khénifra,zone
+MA-05-091-0311,Foum El Anceur,Province de Béni Mellal,Béni Mellal-Khénifra,zone
+MA-05-091-0501,Aghbala,Province de Béni Mellal,Béni Mellal-Khénifra,zone
+MA-05-091-0505,Boutferda,Province de Béni Mellal,Béni Mellal-Khénifra,zone
+MA-05-091-0517,Tizi N'isly,Province de Béni Mellal,Béni Mellal-Khénifra,table8/base
+MA-05-091-0703,Ait Oum El Bekht,Province de Béni Mellal,Béni Mellal-Khénifra,zone
+MA-05-091-0707,Dir El Ksiba,Province de Béni Mellal,Béni Mellal-Khénifra,zone
+MA-05-091-0711,Naour,Province de Béni Mellal,Béni Mellal-Khénifra,zone
+MA-05-091-0713,Taghzirt,Province de Béni Mellal,Béni Mellal-Khénifra,zone
+MA-05-091-0715,Tanougha,Province de Béni Mellal,Béni Mellal-Khénifra,zone
+MA-05-091-1101,Guettaya,Province de Béni Mellal,Béni Mellal-Khénifra,zone
+MA-05-091-1103,Ouled Youssef,Province de Béni Mellal,Béni Mellal-Khénifra,zone
+MA-05-091-1105,Ouled Said Loued,Province de Béni Mellal,Béni Mellal-Khénifra,zone
+MA-05-091-1107,Semguet,Province de Béni Mellal,Béni Mellal-Khénifra,zone
+MA-05-255-0105,Fquih Ben Salah,Province de Fquih Ben Salah,Béni Mellal-Khénifra,zone
+MA-05-255-0109,Ouled Ayad,Province de Fquih Ben Salah,Béni Mellal-Khénifra,zone
+MA-05-255-0111,Souk Sebt Ouled Nemma,Province de Fquih Ben Salah,Béni Mellal-Khénifra,zone
+MA-05-255-0505,Ouled Bourahmoune,Province de Fquih Ben Salah,Béni Mellal-Khénifra,zone
+MA-05-255-0509,Ouled Zmam,Province de Fquih Ben Salah,Béni Mellal-Khénifra,zone
+MA-05-255-0511,Sidi Aissa Ben Ali,Province de Fquih Ben Salah,Béni Mellal-Khénifra,zone
+MA-05-255-0513,Sidi Hammadi,Province de Fquih Ben Salah,Béni Mellal-Khénifra,zone
+MA-05-255-0901,Khalfia,Province de Fquih Ben Salah,Béni Mellal-Khénifra,zone
+MA-05-255-0903,Bni Chegdale,Province de Fquih Ben Salah,Béni Mellal-Khénifra,zone
+MA-05-255-0905,Bni Oukil,Province de Fquih Ben Salah,Béni Mellal-Khénifra,zone
+MA-05-255-0907,Bradia,Province de Fquih Ben Salah,Béni Mellal-Khénifra,zone
+MA-05-255-0909,Hel Merbaa,Province de Fquih Ben Salah,Béni Mellal-Khénifra,zone
+MA-05-255-0911,Krifate,Province de Fquih Ben Salah,Béni Mellal-Khénifra,zone
+MA-05-255-1101,Dar Ould Zidouh,Province de Fquih Ben Salah,Béni Mellal-Khénifra,zone
+MA-05-255-1103,Had Boumoussa,Province de Fquih Ben Salah,Béni Mellal-Khénifra,zone
+MA-05-255-1107,Ouled Nacer,Province de Fquih Ben Salah,Béni Mellal-Khénifra,zone
+MA-05-301-0101,Khenifra,Province de Khénifra,Béni Mellal-Khénifra,zone
+MA-05-301-0105,M'rirt,Province de Khénifra,Béni Mellal-Khénifra,zone
+MA-05-301-0301,Ait Ishaq,Province de Khénifra,Béni Mellal-Khénifra,zone
+MA-05-301-0303,Ait Saadelli,Province de Khénifra,Béni Mellal-Khénifra,zone
+MA-05-301-0305,El Kbab,Province de Khénifra,Béni Mellal-Khénifra,zone
+MA-05-301-0307,Kerrouchen,Province de Khénifra,Béni Mellal-Khénifra,zone
+MA-05-301-0309,Ouaoumana,Province de Khénifra,Béni Mellal-Khénifra,zone
+MA-05-301-0311,Sidi Yahya Ou Saad,Province de Khénifra,Béni Mellal-Khénifra,zone
+MA-05-301-0313,Tighassaline,Province de Khénifra,Béni Mellal-Khénifra,zone
+MA-05-301-0501,Aguelmam Azegza,Province de Khénifra,Béni Mellal-Khénifra,zone
+MA-05-301-0505,El Borj,Province de Khénifra,Béni Mellal-Khénifra,zone
+MA-05-301-0511,Lehri,Province de Khénifra,Béni Mellal-Khénifra,zone
+MA-05-301-0513,Moha Ou Hammou Zayani,Province de Khénifra,Béni Mellal-Khénifra,zone
+MA-05-301-0521,Sidi Amar,Province de Khénifra,Béni Mellal-Khénifra,zone
+MA-05-301-0525,Sidi Lamine,Province de Khénifra,Béni Mellal-Khénifra,zone
+MA-05-301-0703,Aguelmous,Province de Khénifra,Béni Mellal-Khénifra,zone
+MA-05-301-0707,El Hammam,Province de Khénifra,Béni Mellal-Khénifra,zone
+MA-05-301-0709,Had Bouhssoussen,Province de Khénifra,Béni Mellal-Khénifra,zone
+MA-05-301-0715,Moulay Bouazza,Province de Khénifra,Béni Mellal-Khénifra,zone
+MA-05-301-0717,Oum Rabia,Province de Khénifra,Béni Mellal-Khénifra,zone
+MA-05-301-0719,Sebt Ait Rahou,Province de Khénifra,Béni Mellal-Khénifra,zone
+MA-05-311-0101,Bejaad,Province de Khouribga,Béni Mellal-Khénifra,zone
+MA-05-311-0103,Boujniba,Province de Khouribga,Béni Mellal-Khénifra,zone
+MA-05-311-0105,Hattane,Province de Khouribga,Béni Mellal-Khénifra,zone
+MA-05-311-0107,Khouribga,Province de Khouribga,Béni Mellal-Khénifra,zone
+MA-05-311-0109,Oued Zem,Province de Khouribga,Béni Mellal-Khénifra,zone
+MA-05-311-0301,Ain Kaicher,Province de Khouribga,Béni Mellal-Khénifra,zone
+MA-05-311-0303,Bni Bataou,Province de Khouribga,Béni Mellal-Khénifra,zone
+MA-05-311-0305,Bni Zrantel,Province de Khouribga,Béni Mellal-Khénifra,zone
+MA-05-311-0307,Boukhrisse,Province de Khouribga,Béni Mellal-Khénifra,zone
+MA-05-311-0309,Chougrane,Province de Khouribga,Béni Mellal-Khénifra,zone
+MA-05-311-0311,Oulad Gouaouch,Province de Khouribga,Béni Mellal-Khénifra,zone
+MA-05-311-0313,Rouached,Province de Khouribga,Béni Mellal-Khénifra,zone
+MA-05-311-0315,Tachraft,Province de Khouribga,Béni Mellal-Khénifra,zone
+MA-05-311-0501,Bir Mezoui,Province de Khouribga,Béni Mellal-Khénifra,zone
+MA-05-311-0503,Bni Ykhlef,Province de Khouribga,Béni Mellal-Khénifra,zone
+MA-05-311-0505,Boulanouare,Province de Khouribga,Béni Mellal-Khénifra,zone
+MA-05-311-0507,Lagfaf,Province de Khouribga,Béni Mellal-Khénifra,zone
+MA-05-311-0509,El Foqra,Province de Khouribga,Béni Mellal-Khénifra,zone
+MA-05-311-0511,M'fassis,Province de Khouribga,Béni Mellal-Khénifra,zone
+MA-05-311-0513,Oulad Abdoune,Province de Khouribga,Béni Mellal-Khénifra,zone
+MA-05-311-0515,Oulad Azzouz,Province de Khouribga,Béni Mellal-Khénifra,zone
+MA-05-311-0701,Ait Ammar,Province de Khouribga,Béni Mellal-Khénifra,zone
+MA-05-311-0703,Bni Smir,Province de Khouribga,Béni Mellal-Khénifra,zone
+MA-05-311-0705,Braksa,Province de Khouribga,Béni Mellal-Khénifra,zone
+MA-05-311-0707,Kasbat Troch,Province de Khouribga,Béni Mellal-Khénifra,zone
+MA-05-311-0709,Lagnadiz,Province de Khouribga,Béni Mellal-Khénifra,zone
+MA-05-311-0711,Maadna,Province de Khouribga,Béni Mellal-Khénifra,zone
+MA-05-311-0713,Oulad Aissa,Province de Khouribga,Béni Mellal-Khénifra,zone
+MA-05-311-0715,Oulad Boughadi,Province de Khouribga,Béni Mellal-Khénifra,zone
+MA-05-311-0717,Oulad Fennane,Province de Khouribga,Béni Mellal-Khénifra,zone
+MA-05-311-0719,Oulad Ftata,Province de Khouribga,Béni Mellal-Khénifra,zone
+MA-06-111-0101,Benslimane,Province de Benslimane,Casablanca-Settat,zone
+MA-06-111-0103,Bouznika,Province de Benslimane,Casablanca-Settat,zone
+MA-06-111-0105,El Mansouria,Province de Benslimane,Casablanca-Settat,zone
+MA-06-111-0301,Ahlaf,Province de Benslimane,Casablanca-Settat,zone
+MA-06-111-0305,Fdalate,Province de Benslimane,Casablanca-Settat,zone
+MA-06-111-0307,Mellila,Province de Benslimane,Casablanca-Settat,zone
+MA-06-111-0311,Moualine El Oued,Province de Benslimane,Casablanca-Settat,zone
+MA-06-111-0313,Oulad Ali Toualaa,Province de Benslimane,Casablanca-Settat,zone
+MA-06-111-0315,Oulad Yahya Louta,Province de Benslimane,Casablanca-Settat,zone
+MA-06-111-0317,Rdadna Oulad Malek,Province de Benslimane,Casablanca-Settat,zone
+MA-06-111-0319,Ziaida,Province de Benslimane,Casablanca-Settat,zone
+MA-06-111-0501,Bir Ennasr,Province de Benslimane,Casablanca-Settat,zone
+MA-06-111-0503,Ain Tizgha,Province de Benslimane,Casablanca-Settat,zone
+MA-06-111-0504,Sidi Bettache,Province de Benslimane,Casablanca-Settat,zone
+MA-06-111-0505,Charrate,Province de Benslimane,Casablanca-Settat,zone
+MA-06-117-0103,Berrechid,Province de Berrechid,Casablanca-Settat,zone
+MA-06-117-0105,Deroua,Province de Berrechid,Casablanca-Settat,zone
+MA-06-117-0107,El Gara,Province de Berrechid,Casablanca-Settat,zone
+MA-06-117-0109,Had Soualem,Province de Berrechid,Casablanca-Settat,zone
+MA-06-117-0111,Oulad Abbou,Province de Berrechid,Casablanca-Settat,zone
+MA-06-117-0113,Sidi Rahal Chatai,Province de Berrechid,Casablanca-Settat,zone
+MA-06-117-0501,Ben Maachou,Province de Berrechid,Casablanca-Settat,zone
+MA-06-117-0511,Laghnimyine,Province de Berrechid,Casablanca-Settat,zone
+MA-06-117-0513,Lahsasna,Province de Berrechid,Casablanca-Settat,zone
+MA-06-117-0527,Sidi Abdelkhaleq,Province de Berrechid,Casablanca-Settat,zone
+MA-06-117-0529,Sidi El Mekki,Province de Berrechid,Casablanca-Settat,zone
+MA-06-117-0535,Zaouiat Sidi Ben Hamdoun,Province de Berrechid,Casablanca-Settat,zone
+MA-06-117-0805,Foqra Oulad Aameur,Province de Berrechid,Casablanca-Settat,zone
+MA-06-117-0807,Jaqma,Province de Berrechid,Casablanca-Settat,zone
+MA-06-117-0809,Kasbat Ben Mchich,Province de Berrechid,Casablanca-Settat,zone
+MA-06-117-0817,Lambarkiyne,Province de Berrechid,Casablanca-Settat,zone
+MA-06-117-0819,Ouled Cebbah,Province de Berrechid,Casablanca-Settat,zone
+MA-06-117-0820,Oulad Ziyane,Province de Berrechid,Casablanca-Settat,zone
+MA-06-117-0821,Ouled Zidane,Province de Berrechid,Casablanca-Settat,zone
+MA-06-117-0823,Riah,Province de Berrechid,Casablanca-Settat,zone
+MA-06-117-0925,Sahel Oulad H'riz,Province de Berrechid,Casablanca-Settat,zone
+MA-06-117-0933,Soualem Trifiya,Province de Berrechid,Casablanca-Settat,zone
+MA-06-141-0101,Anfa,Préfecture de Casablanca,Casablanca-Settat,zone
+MA-06-141-0103,Maârif,Préfecture de Casablanca,Casablanca-Settat,zone
+MA-06-141-0107,Sidi Belyout,Préfecture de Casablanca,Casablanca-Settat,zone
+MA-06-141-0111,Al-Fida,Préfecture de Casablanca,Casablanca-Settat,zone
+MA-06-141-0113,Mers-Sultan,Préfecture de Casablanca,Casablanca-Settat,zone
+MA-06-141-0121,Aïn-Sebaâ,Préfecture de Casablanca,Casablanca-Settat,zone
+MA-06-141-0123,Asoukhour Assawda,Préfecture de Casablanca,Casablanca-Settat,zone
+MA-06-141-0125,Hay-Mohammadi,Préfecture de Casablanca,Casablanca-Settat,zone
+MA-06-141-0131,Hay-Hassani,Préfecture de Casablanca,Casablanca-Settat,zone
+MA-06-141-0141,Aïn-Chock,Préfecture de Casablanca,Casablanca-Settat,zone
+MA-06-141-0151,Sidi Bernoussi,Préfecture de Casablanca,Casablanca-Settat,zone
+MA-06-141-0153,Sidi Moumen,Préfecture de Casablanca,Casablanca-Settat,zone
+MA-06-141-0161,Ben-M'sick,Préfecture de Casablanca,Casablanca-Settat,zone
+MA-06-141-0163,Sbata,Préfecture de Casablanca,Casablanca-Settat,zone
+MA-06-141-0171,Moulay Rachid,Préfecture de Casablanca,Casablanca-Settat,zone
+MA-06-141-0173,Sidi Othmane,Préfecture de Casablanca,Casablanca-Settat,zone
+MA-06-141-0181,Méchouar de Casablanca,Préfecture de Casablanca,Casablanca-Settat,zone
+MA-06-181-0101,Azemmour,Province d'El Jadida,Casablanca-Settat,zone
+MA-06-181-0103,El Jadida,Province d'El Jadida,Casablanca-Settat,zone
+MA-06-181-0105,Lbir Jdid,Province d'El Jadida,Casablanca-Settat,zone
+MA-06-181-0301,Chtouka,Province d'El Jadida,Casablanca-Settat,zone
+MA-06-181-0305,Laghdira,Province d'El Jadida,Casablanca-Settat,zone
+MA-06-181-0307,Lamharza Essahel,Province d'El Jadida,Casablanca-Settat,zone
+MA-06-181-0311,Sidi Ali Ben Hamdouche,Province d'El Jadida,Casablanca-Settat,zone
+MA-06-181-0501,My Abdellah,Province d'El Jadida,Casablanca-Settat,zone
+MA-06-181-0503,Oulad Aissa,Province d'El Jadida,Casablanca-Settat,zone
+MA-06-181-0505,Ouled Ghanem,Province d'El Jadida,Casablanca-Settat,zone
+MA-06-181-0507,Ouled Hcine,Province d'El Jadida,Casablanca-Settat,zone
+MA-06-181-0509,Sidi Abed,Province d'El Jadida,Casablanca-Settat,zone
+MA-06-181-0511,Sidi M'hamed Akhdim,Province d'El Jadida,Casablanca-Settat,zone
+MA-06-181-0703,Haouzia,Province d'El Jadida,Casablanca-Settat,zone
+MA-06-181-0709,Oulad Rahmoune,Province d'El Jadida,Casablanca-Settat,zone
+MA-06-181-0901,Boulaouane,Province d'El Jadida,Casablanca-Settat,zone
+MA-06-181-0903,Chaibate,Province d'El Jadida,Casablanca-Settat,zone
+MA-06-181-0905,Mettouh,Province d'El Jadida,Casablanca-Settat,zone
+MA-06-181-0907,Mogress,Province d'El Jadida,Casablanca-Settat,zone
+MA-06-181-0909,Oulad Hamdane,Province d'El Jadida,Casablanca-Settat,zone
+MA-06-181-0911,Oulad Sidi Ali Ben Youssef,Province d'El Jadida,Casablanca-Settat,zone
+MA-06-181-0913,Ouled Frej,Province d'El Jadida,Casablanca-Settat,zone
+MA-06-181-0915,Sebt Saiss,Province d'El Jadida,Casablanca-Settat,zone
+MA-06-181-0917,Si Hsaien Ben Abderrahmane,Province d'El Jadida,Casablanca-Settat,zone
+MA-06-181-0919,Sidi Smail,Province d'El Jadida,Casablanca-Settat,zone
+MA-06-181-0921,Zaouiat Saiss,Province d'El Jadida,Casablanca-Settat,zone
+MA-06-181-0923,Zaouiat Lakouacem,Province d'El Jadida,Casablanca-Settat,zone
+MA-06-355-0101,Lahraouyine,Province de Médiouna,Casablanca-Settat,zone
+MA-06-355-0103,Mediouna,Province de Médiouna,Casablanca-Settat,zone
+MA-06-355-0105,Tit Mellil,Province de Médiouna,Casablanca-Settat,zone
+MA-06-355-0107,Almajjatia Oulad Taleb,Province de Médiouna,Casablanca-Settat,zone
+MA-06-355-0109,Sidi Hajjaj Oued Hassar,Province de Médiouna,Casablanca-Settat,zone
+MA-06-371-0101,Mohammadia,Préfecture de Mohammadia,Casablanca-Settat,zone
+MA-06-371-0103,Ain Harrouda,Préfecture de Mohammadia,Casablanca-Settat,zone
+MA-06-371-0105,Bni Yakhlef,Préfecture de Mohammadia,Casablanca-Settat,zone
+MA-06-371-0107,Ech-challalate,Préfecture de Mohammadia,Casablanca-Settat,zone
+MA-06-371-0305,Sidi Moussa Ben Ali,Préfecture de Mohammadia,Casablanca-Settat,zone
+MA-06-371-0307,Sidi Moussa El Majdoub,Préfecture de Mohammadia,Casablanca-Settat,zone
+MA-06-385-0101,Bouskoura,Province de Nouaceur,Casablanca-Settat,zone
+MA-06-385-0102,Dar Bouazza,Province de Nouaceur,Casablanca-Settat,zone
+MA-06-385-0103,Nouaceur,Province de Nouaceur,Casablanca-Settat,zone
+MA-06-385-0105,Ouled Salah,Province de Nouaceur,Casablanca-Settat,zone
+MA-06-385-0107,Oulad Azzouz,Province de Nouaceur,Casablanca-Settat,zone
+MA-06-461-0101,Ben Ahmed,Province de Settat,Casablanca-Settat,zone
+MA-06-461-0105,El Borouj,Province de Settat,Casablanca-Settat,zone
+MA-06-461-0109,Loulad,Province de Settat,Casablanca-Settat,zone
+MA-06-461-0113,Oulad M'rah,Province de Settat,Casablanca-Settat,zone
+MA-06-461-0115,Settat,Province de Settat,Casablanca-Settat,zone
+MA-06-461-0701,Ain Blal,Province de Settat,Casablanca-Settat,zone
+MA-06-461-0703,Bni Khloug,Province de Settat,Casablanca-Settat,zone
+MA-06-461-0705,Dar Chaffai,Province de Settat,Casablanca-Settat,zone
+MA-06-461-0707,Laqraqra,Province de Settat,Casablanca-Settat,zone
+MA-06-461-0709,Meskoura,Province de Settat,Casablanca-Settat,zone
+MA-06-461-0711,Oulad Amer,Province de Settat,Casablanca-Settat,zone
+MA-06-461-0713,Oulad Bouali Nouaja,Province de Settat,Casablanca-Settat,zone
+MA-06-461-0715,Oulad Fares El Halla,Province de Settat,Casablanca-Settat,zone
+MA-06-461-0717,Oulad Freiha,Province de Settat,Casablanca-Settat,zone
+MA-06-461-0719,Sidi Ahmed El Khadir,Province de Settat,Casablanca-Settat,zone
+MA-06-461-0721,Sidi Boumehdi,Province de Settat,Casablanca-Settat,zone
+MA-06-461-1102,Ain Dorbane-Lahlaf,Province de Settat,Casablanca-Settat,zone
+MA-06-461-1103,Bouguargouh,Province de Settat,Casablanca-Settat,zone
+MA-06-461-1107,Lakhzazra,Province de Settat,Casablanca-Settat,zone
+MA-06-461-1113,M'garto,Province de Settat,Casablanca-Settat,zone
+MA-06-461-1115,N'khila,Province de Settat,Casablanca-Settat,zone
+MA-06-461-1123,Ouled M'hamed,Province de Settat,Casablanca-Settat,zone
+MA-06-461-1129,Sidi Abdelkrim,Province de Settat,Casablanca-Settat,zone
+MA-06-461-1131,Sidi Dahbi,Province de Settat,Casablanca-Settat,zone
+MA-06-461-1309,Mniaa,Province de Settat,Casablanca-Settat,zone
+MA-06-461-1311,Mrizigue,Province de Settat,Casablanca-Settat,zone
+MA-06-461-1317,Oued Naanaa,Province de Settat,Casablanca-Settat,zone
+MA-06-461-1319,Oulad Chbana,Province de Settat,Casablanca-Settat,zone
+MA-06-461-1321,Oulad Fares,Province de Settat,Casablanca-Settat,zone
+MA-06-461-1325,Ras El Ain Chaouia,Province de Settat,Casablanca-Settat,zone
+MA-06-461-1327,Sgamna,Province de Settat,Casablanca-Settat,zone
+MA-06-461-1333,Sidi Hajjaj,Province de Settat,Casablanca-Settat,zone
+MA-06-461-1505,Gdana,Province de Settat,Casablanca-Settat,zone
+MA-06-461-1509,Khemisset Chaouia,Province de Settat,Casablanca-Settat,zone
+MA-06-461-1511,Lahouaza,Province de Settat,Casablanca-Settat,zone
+MA-06-461-1514,Mzamza Janoubia,Province de Settat,Casablanca-Settat,zone
+MA-06-461-1515,Mzoura,Province de Settat,Casablanca-Settat,zone
+MA-06-461-1519,Oulad Said,Province de Settat,Casablanca-Settat,zone
+MA-06-461-1525,Sidi El Aidi,Province de Settat,Casablanca-Settat,zone
+MA-06-461-1703,Bni Yagrine,Province de Settat,Casablanca-Settat,zone
+MA-06-461-1707,Guisser,Province de Settat,Casablanca-Settat,zone
+MA-06-461-1713,Machraa Ben Abbou,Province de Settat,Casablanca-Settat,zone
+MA-06-461-1721,Oulad Sghir,Province de Settat,Casablanca-Settat,zone
+MA-06-461-1723,Rima,Province de Settat,Casablanca-Settat,zone
+MA-06-461-1727,Sidi Mohammed Ben Rahal,Province de Settat,Casablanca-Settat,zone
+MA-06-461-1731,Toualet,Province de Settat,Casablanca-Settat,zone
+MA-06-467-0105,Loualidia,Province de Sidi Bennour,Casablanca-Settat,zone
+MA-06-467-0107,Sidi Bennour,Province de Sidi Bennour,Casablanca-Settat,zone
+MA-06-467-0109,Zmamra,Province de Sidi Bennour,Casablanca-Settat,zone
+MA-06-467-0301,Bni Hilal,Province de Sidi Bennour,Casablanca-Settat,zone
+MA-06-467-0303,Bni Tsiriss,Province de Sidi Bennour,Casablanca-Settat,zone
+MA-06-467-0309,Khmis Ksiba,Province de Sidi Bennour,Casablanca-Settat,zone
+MA-06-467-0317,Laamria,Province de Sidi Bennour,Casablanca-Settat,zone
+MA-06-467-0319,Laaounate,Province de Sidi Bennour,Casablanca-Settat,zone
+MA-06-467-0325,Metrane,Province de Sidi Bennour,Casablanca-Settat,zone
+MA-06-467-0331,Oulad Boussaken,Province de Sidi Bennour,Casablanca-Settat,zone
+MA-06-467-0511,Koudiat Bni Dghough,Province de Sidi Bennour,Casablanca-Settat,zone
+MA-06-467-0513,Kridid,Province de Sidi Bennour,Casablanca-Settat,zone
+MA-06-467-0515,Laagagcha,Province de Sidi Bennour,Casablanca-Settat,zone
+MA-06-467-0529,Oulad Amrane,Province de Sidi Bennour,Casablanca-Settat,zone
+MA-06-467-0535,Tamda,Province de Sidi Bennour,Casablanca-Settat,zone
+MA-06-467-0705,Bouhmame,Province de Sidi Bennour,Casablanca-Settat,zone
+MA-06-467-0707,Jabria,Province de Sidi Bennour,Casablanca-Settat,zone
+MA-06-467-0721,Laatatra,Province de Sidi Bennour,Casablanca-Settat,zone
+MA-06-467-0723,Lmechrek,Province de Sidi Bennour,Casablanca-Settat,zone
+MA-06-467-0727,M'tal,Province de Sidi Bennour,Casablanca-Settat,zone
+MA-06-467-0733,Oulad Si Bouhya,Province de Sidi Bennour,Casablanca-Settat,zone
+MA-06-467-1101,Laghnadra,Province de Sidi Bennour,Casablanca-Settat,zone
+MA-06-467-1103,Lgharbia,Province de Sidi Bennour,Casablanca-Settat,zone
+MA-06-467-1107,Oulad Sbaita,Province de Sidi Bennour,Casablanca-Settat,zone
+MA-06-467-1109,Saniat Berguig,Province de Sidi Bennour,Casablanca-Settat,zone
+MA-07-041-0101,Ait Ourir,Province d'Al Haouz,Marrakech-Safi,zone
+MA-07-041-0103,Amizmiz,Province d'Al Haouz,Marrakech-Safi,zone
+MA-07-041-0109,Tahannaout,Province d'Al Haouz,Marrakech-Safi,zone
+MA-07-041-0305,Ait Faska,Province d'Al Haouz,Marrakech-Safi,zone
+MA-07-041-0309,Ait Sidi Daoud,Province d'Al Haouz,Marrakech-Safi,zone
+MA-07-041-0311,Ghmate,Province d'Al Haouz,Marrakech-Safi,zone
+MA-07-041-0313,Iguerferouane,Province d'Al Haouz,Marrakech-Safi,zone
+MA-07-041-0315,Sidi Abdellah Ghiat,Province d'Al Haouz,Marrakech-Safi,zone
+MA-07-041-0319,Tamazouzte,Province d'Al Haouz,Marrakech-Safi,zone
+MA-07-041-0323,Tidili Mesfioua,Province d'Al Haouz,Marrakech-Safi,zone
+MA-07-041-0501,Amghras,Province d'Al Haouz,Marrakech-Safi,zone
+MA-07-041-0505,Anougal,Province d'Al Haouz,Marrakech-Safi,zone
+MA-07-041-0507,Azgour,Province d'Al Haouz,Marrakech-Safi,zone
+MA-07-041-0509,Dar Jamaa,Province d'Al Haouz,Marrakech-Safi,zone
+MA-07-041-0511,Lalla Takarkoust,Province d'Al Haouz,Marrakech-Safi,zone
+MA-07-041-0513,Ouazguita,Province d'Al Haouz,Marrakech-Safi,zone
+MA-07-041-0515,Oulad Mtaa,Province d'Al Haouz,Marrakech-Safi,zone
+MA-07-041-0517,Sidi Badhaj,Province d'Al Haouz,Marrakech-Safi,zone
+MA-07-041-0519,Tizguine,Province d'Al Haouz,Marrakech-Safi,zone
+MA-07-041-0701,Aghbar,Province d'Al Haouz,Marrakech-Safi,zone
+MA-07-041-0703,Asni,Province d'Al Haouz,Marrakech-Safi,zone
+MA-07-041-0705,Ighil,Province d'Al Haouz,Marrakech-Safi,zone
+MA-07-041-0707,Ijoukak,Province d'Al Haouz,Marrakech-Safi,zone
+MA-07-041-0709,Imgdal,Province d'Al Haouz,Marrakech-Safi,zone
+MA-07-041-0711,Ouirgane,Province d'Al Haouz,Marrakech-Safi,zone
+MA-07-041-0713,Talat N'yaaqoub,Province d'Al Haouz,Marrakech-Safi,zone
+MA-07-041-0901,Moulay Brahim,Province d'Al Haouz,Marrakech-Safi,zone
+MA-07-041-0903,Oukaimden,Province d'Al Haouz,Marrakech-Safi,zone
+MA-07-041-0905,Ourika,Province d'Al Haouz,Marrakech-Safi,zone
+MA-07-041-0907,Sti Fadma,Province d'Al Haouz,Marrakech-Safi,zone
+MA-07-041-0911,Tameslohte,Province d'Al Haouz,Marrakech-Safi,zone
+MA-07-041-0913,Aghouatim,Province d'Al Haouz,Marrakech-Safi,zone
+MA-07-041-1101,Abadou,Province d'Al Haouz,Marrakech-Safi,zone
+MA-07-041-1103,Ait Aadel,Province d'Al Haouz,Marrakech-Safi,zone
+MA-07-041-1107,Ait Hkim-Ait Yzid,Province d'Al Haouz,Marrakech-Safi,zone
+MA-07-041-1117,Tamaguert,Province d'Al Haouz,Marrakech-Safi,zone
+MA-07-041-1121,Tazart,Province d'Al Haouz,Marrakech-Safi,zone
+MA-07-041-1125,Tighedouine,Province d'Al Haouz,Marrakech-Safi,zone
+MA-07-041-1127,Touama,Province d'Al Haouz,Marrakech-Safi,zone
+MA-07-041-1129,Zerkten,Province d'Al Haouz,Marrakech-Safi,zone
+MA-07-161-0101,Chichaoua,Province de Chichaoua,Marrakech-Safi,zone
+MA-07-161-0103,Imintanoute,Province de Chichaoua,Marrakech-Safi,zone
+MA-07-161-0301,Ahdil,Province de Chichaoua,Marrakech-Safi,zone
+MA-07-161-0303,Ait Hadi,Province de Chichaoua,Marrakech-Safi,zone
+MA-07-161-0305,Lamzoudia,Province de Chichaoua,Marrakech-Safi,zone
+MA-07-161-0307,Oulad Moumna,Province de Chichaoua,Marrakech-Safi,zone
+MA-07-161-0309,Saidate,Province de Chichaoua,Marrakech-Safi,zone
+MA-07-161-0311,Sid L'mokhtar,Province de Chichaoua,Marrakech-Safi,zone
+MA-07-161-0313,Sidi Bouzid Arragragui,Province de Chichaoua,Marrakech-Safi,zone
+MA-07-161-0315,Sidi M'hamed Dalil,Province de Chichaoua,Marrakech-Safi,zone
+MA-07-161-0501,Afalla Issen,Province de Chichaoua,Marrakech-Safi,zone
+MA-07-161-0503,Ain Tazitounte,Province de Chichaoua,Marrakech-Safi,zone
+MA-07-161-0505,Ait Haddou Youssef,Province de Chichaoua,Marrakech-Safi,zone
+MA-07-161-0507,Irohalen,Province de Chichaoua,Marrakech-Safi,zone
+MA-07-161-0509,Lalla Aaziza,Province de Chichaoua,Marrakech-Safi,zone
+MA-07-161-0511,Nfifa,Province de Chichaoua,Marrakech-Safi,zone
+MA-07-161-0513,Ouad L'bour,Province de Chichaoua,Marrakech-Safi,zone
+MA-07-161-0515,Sidi Ghanem,Province de Chichaoua,Marrakech-Safi,zone
+MA-07-161-0517,Timezgadiouine,Province de Chichaoua,Marrakech-Safi,zone
+MA-07-161-0701,Adassil,Province de Chichaoua,Marrakech-Safi,zone
+MA-07-161-0703,Assif El Mal,Province de Chichaoua,Marrakech-Safi,zone
+MA-07-161-0705,Douirane,Province de Chichaoua,Marrakech-Safi,zone
+MA-07-161-0707,Gmassa,Province de Chichaoua,Marrakech-Safi,zone
+MA-07-161-0709,Imindounit,Province de Chichaoua,Marrakech-Safi,zone
+MA-07-161-0711,Majjat,Province de Chichaoua,Marrakech-Safi,zone
+MA-07-161-0713,M'zouda,Province de Chichaoua,Marrakech-Safi,zone
+MA-07-161-0715,Zaouia Annahlia,Province de Chichaoua,Marrakech-Safi,zone
+MA-07-161-0901,Bouabout,Province de Chichaoua,Marrakech-Safi,zone
+MA-07-161-0903,Bouabout Amdlane,Province de Chichaoua,Marrakech-Safi,zone
+MA-07-161-0905,Ichamraren,Province de Chichaoua,Marrakech-Safi,zone
+MA-07-161-0907,Kouzemt,Province de Chichaoua,Marrakech-Safi,zone
+MA-07-161-0909,Rahhala,Province de Chichaoua,Marrakech-Safi,zone
+MA-07-161-0911,Sidi Abdelmoumen,Province de Chichaoua,Marrakech-Safi,zone
+MA-07-161-0913,Taouloukoult,Province de Chichaoua,Marrakech-Safi,zone
+MA-07-161-0915,Timlilt,Province de Chichaoua,Marrakech-Safi,zone
+MA-07-191-0103,Kelâat Sraghna,Province d'El Kelâa Des-Sraghna,Marrakech-Safi,zone
+MA-07-191-0105,Laattaouia,Province d'El Kelâa Des-Sraghna,Marrakech-Safi,zone
+MA-07-191-0107,Sidi Rahal,Province d'El Kelâa Des-Sraghna,Marrakech-Safi,zone
+MA-07-191-0109,Tamallalt,Province d'El Kelâa Des-Sraghna,Marrakech-Safi,zone
+MA-07-191-0503,Bouya Omar,Province d'El Kelâa Des-Sraghna,Marrakech-Safi,zone
+MA-07-191-0505,Choara,Province d'El Kelâa Des-Sraghna,Marrakech-Safi,zone
+MA-07-191-0507,Dzouz,Province d'El Kelâa Des-Sraghna,Marrakech-Safi,zone
+MA-07-191-0509,Fraita,Province d'El Kelâa Des-Sraghna,Marrakech-Safi,zone
+MA-07-191-0515,Laatamna,Province d'El Kelâa Des-Sraghna,Marrakech-Safi,zone
+MA-07-191-0516,Laattaouia Ech-Chaibia,Province d'El Kelâa Des-Sraghna,Marrakech-Safi,zone
+MA-07-191-0521,Ouargui,Province d'El Kelâa Des-Sraghna,Marrakech-Safi,zone
+MA-07-191-0523,Oulad Aarrad,Province d'El Kelâa Des-Sraghna,Marrakech-Safi,zone
+MA-07-191-0711,Jbiel,Province d'El Kelâa Des-Sraghna,Marrakech-Safi,zone
+MA-07-191-0713,Jouala,Province d'El Kelâa Des-Sraghna,Marrakech-Safi,zone
+MA-07-191-0731,Zemrane,Province d'El Kelâa Des-Sraghna,Marrakech-Safi,zone
+MA-07-191-0733,Zemrane Charqia,Province d'El Kelâa Des-Sraghna,Marrakech-Safi,zone
+MA-07-191-0901,Assahrij,Province d'El Kelâa Des-Sraghna,Marrakech-Safi,table8/base
+MA-07-191-0917,Louad Lakhdar,Province d'El Kelâa Des-Sraghna,Marrakech-Safi,zone
+MA-07-191-0919,M'zem Sanhaja,Province d'El Kelâa Des-Sraghna,Marrakech-Safi,zone
+MA-07-191-0925,Oulad Khallouf,Province d'El Kelâa Des-Sraghna,Marrakech-Safi,zone
+MA-07-191-0927,Sidi Aissa Ben Slimane,Province d'El Kelâa Des-Sraghna,Marrakech-Safi,zone
+MA-07-191-0929,Sour El Aaz,Province d'El Kelâa Des-Sraghna,Marrakech-Safi,zone
+MA-07-191-1107,El Marbouh,Province d'El Kelâa Des-Sraghna,Marrakech-Safi,zone
+MA-07-191-1111,Hiadna,Province d'El Kelâa Des-Sraghna,Marrakech-Safi,zone
+MA-07-191-1113,Lounasda,Province d'El Kelâa Des-Sraghna,Marrakech-Safi,zone
+MA-07-191-1115,Mayate,Province d'El Kelâa Des-Sraghna,Marrakech-Safi,zone
+MA-07-191-1121,Oulad Cherki,Province d'El Kelâa Des-Sraghna,Marrakech-Safi,zone
+MA-07-191-1123,Oulad El Garne,Province d'El Kelâa Des-Sraghna,Marrakech-Safi,zone
+MA-07-191-1129,Oulad Sbih,Province d'El Kelâa Des-Sraghna,Marrakech-Safi,zone
+MA-07-191-1131,Oulad Yaacoub,Province d'El Kelâa Des-Sraghna,Marrakech-Safi,zone
+MA-07-191-1133,Oulad Zarrad,Province d'El Kelâa Des-Sraghna,Marrakech-Safi,zone
+MA-07-191-1141,Znada,Province d'El Kelâa Des-Sraghna,Marrakech-Safi,zone
+MA-07-191-1301,Chtaiba,Province d'El Kelâa Des-Sraghna,Marrakech-Safi,zone
+MA-07-191-1303,Eddachra,Province d'El Kelâa Des-Sraghna,Marrakech-Safi,zone
+MA-07-191-1305,El Aamria,Province d'El Kelâa Des-Sraghna,Marrakech-Safi,zone
+MA-07-191-1309,Errafiaya,Province d'El Kelâa Des-Sraghna,Marrakech-Safi,zone
+MA-07-191-1317,Oulad Aamer,Province d'El Kelâa Des-Sraghna,Marrakech-Safi,zone
+MA-07-191-1319,Oulad Bouali Loued,Province d'El Kelâa Des-Sraghna,Marrakech-Safi,zone
+MA-07-191-1325,Oulad Massaoud,Province d'El Kelâa Des-Sraghna,Marrakech-Safi,zone
+MA-07-191-1327,Oulad Msabbel,Province d'El Kelâa Des-Sraghna,Marrakech-Safi,zone
+MA-07-191-1335,Sidi El Hattab,Province d'El Kelâa Des-Sraghna,Marrakech-Safi,zone
+MA-07-191-1337,Sidi Moussa,Province d'El Kelâa Des-Sraghna,Marrakech-Safi,zone
+MA-07-191-1339,Taouzint,Province d'El Kelâa Des-Sraghna,Marrakech-Safi,zone
+MA-07-211-0101,Ait Daoud,Province d'Essaouira,Marrakech-Safi,zone
+MA-07-211-0103,El Hanchane,Province d'Essaouira,Marrakech-Safi,zone
+MA-07-211-0105,Essaouira,Province d'Essaouira,Marrakech-Safi,zone
+MA-07-211-0107,Talmest,Province d'Essaouira,Marrakech-Safi,zone
+MA-07-211-0109,Tamanar,Province d'Essaouira,Marrakech-Safi,zone
+MA-07-211-0303,Aquermoud,Province d'Essaouira,Marrakech-Safi,zone
+MA-07-211-0305,Had Dra,Province d'Essaouira,Marrakech-Safi,zone
+MA-07-211-0321,Moulay Bouzarqtoune,Province d'Essaouira,Marrakech-Safi,zone
+MA-07-211-0325,M'khalif,Province d'Essaouira,Marrakech-Safi,zone
+MA-07-211-0331,Ounagha,Province d'Essaouira,Marrakech-Safi,zone
+MA-07-211-0333,Sidi Abdeljalil,Province d'Essaouira,Marrakech-Safi,zone
+MA-07-211-0337,Sidi Ali El Korati,Province d'Essaouira,Marrakech-Safi,zone
+MA-07-211-0341,Sidi Ishaq,Province d'Essaouira,Marrakech-Safi,zone
+MA-07-211-0343,Sidi Laaroussi,Province d'Essaouira,Marrakech-Safi,zone
+MA-07-211-0349,Takate,Province d'Essaouira,Marrakech-Safi,zone
+MA-07-211-0351,Zaouiat Ben Hmida,Province d'Essaouira,Marrakech-Safi,zone
+MA-07-211-0505,Aguerd,Province d'Essaouira,Marrakech-Safi,zone
+MA-07-211-0507,Ait Aissa Ihahane,Province d'Essaouira,Marrakech-Safi,zone
+MA-07-211-0517,Ida Ou Aazza,Province d'Essaouira,Marrakech-Safi,zone
+MA-07-211-0519,Ida Ou Guelloul,Province d'Essaouira,Marrakech-Safi,zone
+MA-07-211-0521,Ida Ou Kazzou,Province d'Essaouira,Marrakech-Safi,zone
+MA-07-211-0523,Imgrade,Province d'Essaouira,Marrakech-Safi,zone
+MA-07-211-0525,Imi-N'tlit,Province d'Essaouira,Marrakech-Safi,zone
+MA-07-211-0527,Sidi Ahmed Essayeh,Province d'Essaouira,Marrakech-Safi,zone
+MA-07-211-0529,Sidi El Jazouli,Province d'Essaouira,Marrakech-Safi,zone
+MA-07-211-0533,Sidi Hmad Ou M'barek,Province d'Essaouira,Marrakech-Safi,zone
+MA-07-211-0535,Sidi H'mad Ou Hamed,Province d'Essaouira,Marrakech-Safi,zone
+MA-07-211-0537,Sidi Kaouki,Province d'Essaouira,Marrakech-Safi,zone
+MA-07-211-0539,Smimou,Province d'Essaouira,Marrakech-Safi,zone
+MA-07-211-0541,Tafedna,Province d'Essaouira,Marrakech-Safi,zone
+MA-07-211-0547,Targante,Province d'Essaouira,Marrakech-Safi,zone
+MA-07-211-0549,Tidzi,Province d'Essaouira,Marrakech-Safi,zone
+MA-07-211-0551,Timzguida-Ouftas,Province d'Essaouira,Marrakech-Safi,zone
+MA-07-211-0703,Aglif,Province d'Essaouira,Marrakech-Safi,zone
+MA-07-211-0709,Assais,Province d'Essaouira,Marrakech-Safi,zone
+MA-07-211-0711,Bizdad,Province d'Essaouira,Marrakech-Safi,zone
+MA-07-211-0713,Bouzemmour,Province d'Essaouira,Marrakech-Safi,zone
+MA-07-211-0715,Ezzaouite,Province d'Essaouira,Marrakech-Safi,zone
+MA-07-211-0731,Sidi Ghaneme,Province d'Essaouira,Marrakech-Safi,zone
+MA-07-211-0743,Tahelouante,Province d'Essaouira,Marrakech-Safi,zone
+MA-07-211-0745,Takoucht,Province d'Essaouira,Marrakech-Safi,zone
+MA-07-211-0901,Ait Said,Province d'Essaouira,Marrakech-Safi,zone
+MA-07-211-0907,Kechoula,Province d'Essaouira,Marrakech-Safi,zone
+MA-07-211-0909,Korimate,Province d'Essaouira,Marrakech-Safi,zone
+MA-07-211-0911,Lagdadra,Province d'Essaouira,Marrakech-Safi,zone
+MA-07-211-0913,Lahsinate,Province d'Essaouira,Marrakech-Safi,zone
+MA-07-211-0915,Mejji,Province d'Essaouira,Marrakech-Safi,zone
+MA-07-211-0917,Meskala,Province d'Essaouira,Marrakech-Safi,zone
+MA-07-211-0919,Mouarid,Province d'Essaouira,Marrakech-Safi,zone
+MA-07-211-0923,Mzilate,Province d'Essaouira,Marrakech-Safi,zone
+MA-07-211-0929,Oulad M'rabet,Province d'Essaouira,Marrakech-Safi,zone
+MA-07-211-0935,Sidi Aissa Regragui,Province d'Essaouira,Marrakech-Safi,zone
+MA-07-211-0939,Sidi Boulaalam,Province d'Essaouira,Marrakech-Safi,zone
+MA-07-211-0945,Sidi M'hamed Ou Marzouq,Province d'Essaouira,Marrakech-Safi,zone
+MA-07-211-0947,Tafetachte,Province d'Essaouira,Marrakech-Safi,zone
+MA-07-351-0101,Méchouar-Kasba,Préfecture de Marrakech,Marrakech-Safi,table8/base
+MA-07-351-0103,Annakhil,Préfecture de Marrakech,Marrakech-Safi,zone
+MA-07-351-0105,Gueliz,Préfecture de Marrakech,Marrakech-Safi,zone
+MA-07-351-0107,Marrakech-Médina,Préfecture de Marrakech,Marrakech-Safi,zone
+MA-07-351-0109,Ménara,Préfecture de Marrakech,Marrakech-Safi,zone
+MA-07-351-0111,Sidi Youssef Ben Ali,Préfecture de Marrakech,Marrakech-Safi,zone
+MA-07-351-0113,Tassoultante,Préfecture de Marrakech,Marrakech-Safi,zone
+MA-07-351-0201,Al Ouidane,Préfecture de Marrakech,Marrakech-Safi,zone
+MA-07-351-0207,Ouahat Sidi Brahim,Préfecture de Marrakech,Marrakech-Safi,zone
+MA-07-351-0209,Oulad Hassoune,Préfecture de Marrakech,Marrakech-Safi,zone
+MA-07-351-0303,Harbil,Préfecture de Marrakech,Marrakech-Safi,zone
+MA-07-351-0305,M'nabha,Préfecture de Marrakech,Marrakech-Safi,zone
+MA-07-351-0311,Ouled Dlim,Préfecture de Marrakech,Marrakech-Safi,zone
+MA-07-351-0501,Agafay,Préfecture de Marrakech,Marrakech-Safi,zone
+MA-07-351-0503,Ait Imour,Préfecture de Marrakech,Marrakech-Safi,zone
+MA-07-351-0505,Loudaya,Préfecture de Marrakech,Marrakech-Safi,zone
+MA-07-351-0509,Sid Zouine,Préfecture de Marrakech,Marrakech-Safi,zone
+MA-07-351-0707,Saada,Préfecture de Marrakech,Marrakech-Safi,zone
+MA-07-351-0711,Souihla,Préfecture de Marrakech,Marrakech-Safi,zone
+MA-07-427-0101,Ben Guerir,Province de Rehamna,Marrakech-Safi,zone
+MA-07-427-0117,Sidi Bou Othmane,Province de Rehamna,Marrakech-Safi,zone
+MA-07-427-0701,Ait Hammou,Province de Rehamna,Marrakech-Safi,zone
+MA-07-427-0703,Ait Taleb,Province de Rehamna,Marrakech-Safi,zone
+MA-07-427-0705,Bouchane,Province de Rehamna,Marrakech-Safi,zone
+MA-07-427-0707,Jaafra,Province de Rehamna,Marrakech-Safi,zone
+MA-07-427-0709,Labrikiyne,Province de Rehamna,Marrakech-Safi,zone
+MA-07-427-0711,Oulad Aamer Tizmarine,Province de Rehamna,Marrakech-Safi,zone
+MA-07-427-0713,Oulad Hassoune Hamri,Province de Rehamna,Marrakech-Safi,zone
+MA-07-427-0715,Sidi Abdellah,Province de Rehamna,Marrakech-Safi,zone
+MA-07-427-0717,Sidi Ali Labrahla,Province de Rehamna,Marrakech-Safi,zone
+MA-07-427-0719,Sidi Ghanem,Province de Rehamna,Marrakech-Safi,zone
+MA-07-427-0721,Sidi Mansour,Province de Rehamna,Marrakech-Safi,zone
+MA-07-427-0723,Skhour Rhamna,Province de Rehamna,Marrakech-Safi,zone
+MA-07-427-0725,Skoura Lhadra,Province de Rehamna,Marrakech-Safi,zone
+MA-07-427-0901,Akarma,Province de Rehamna,Marrakech-Safi,zone
+MA-07-427-0903,Bourrous,Province de Rehamna,Marrakech-Safi,zone
+MA-07-427-0905,Jaidate,Province de Rehamna,Marrakech-Safi,zone
+MA-07-427-0906,Jbilate,Province de Rehamna,Marrakech-Safi,zone
+MA-07-427-0907,Lamharra,Province de Rehamna,Marrakech-Safi,zone
+MA-07-427-0909,Nzalat Laadam,Province de Rehamna,Marrakech-Safi,zone
+MA-07-427-0911,Oulad Imloul,Province de Rehamna,Marrakech-Safi,zone
+MA-07-427-0913,Ras Ain Rhamna,Province de Rehamna,Marrakech-Safi,zone
+MA-07-427-0915,Sidi Boubker,Province de Rehamna,Marrakech-Safi,zone
+MA-07-427-0919,Tlauh,Province de Rehamna,Marrakech-Safi,zone
+MA-07-431-0103,Safi,Province de Safi,Marrakech-Safi,zone
+MA-07-431-0109,Jamaat Shaim,Province de Safi,Marrakech-Safi,zone
+MA-07-431-0111,Sebt Gzoula,Province de Safi,Marrakech-Safi,zone
+MA-07-431-0301,Bouguedra,Province de Safi,Marrakech-Safi,zone
+MA-07-431-0302,Chahda,Province de Safi,Marrakech-Safi,zone
+MA-07-431-0303,El Gouraani,Province de Safi,Marrakech-Safi,zone
+MA-07-431-0305,Labkhati,Province de Safi,Marrakech-Safi,zone
+MA-07-431-0307,Lahdar,Province de Safi,Marrakech-Safi,zone
+MA-07-431-0309,Lamrasla,Province de Safi,Marrakech-Safi,zone
+MA-07-431-0311,Lamsabih,Province de Safi,Marrakech-Safi,zone
+MA-07-431-0313,Sidi Aissa,Province de Safi,Marrakech-Safi,zone
+MA-07-431-0315,Sidi Ettiji,Province de Safi,Marrakech-Safi,zone
+MA-07-431-0701,Atouabet,Province de Safi,Marrakech-Safi,zone
+MA-07-431-0703,El Ghiate,Province de Safi,Marrakech-Safi,zone
+MA-07-431-0705,Khatazakane,Province de Safi,Marrakech-Safi,zone
+MA-07-431-0707,Laamamra,Province de Safi,Marrakech-Safi,zone
+MA-07-431-0709,Lamaachate,Province de Safi,Marrakech-Safi,zone
+MA-07-431-0711,Nagga,Province de Safi,Marrakech-Safi,zone
+MA-07-431-0713,Ouled Salmane,Province de Safi,Marrakech-Safi,zone
+MA-07-431-0901,Ayir,Province de Safi,Marrakech-Safi,zone
+MA-07-431-0903,Dar Si Aissa,Province de Safi,Marrakech-Safi,zone
+MA-07-431-0905,El Beddouza,Province de Safi,Marrakech-Safi,zone
+MA-07-431-0907,Hrara,Province de Safi,Marrakech-Safi,zone
+MA-07-431-0909,Moul El Bergui,Province de Safi,Marrakech-Safi,zone
+MA-07-431-0915,Saadla,Province de Safi,Marrakech-Safi,zone
+MA-07-585-0107,Echemmaia,Province de Youssoufia,Marrakech-Safi,zone
+MA-07-585-0113,Youssoufia,Province de Youssoufia,Marrakech-Safi,zone
+MA-07-585-0507,Ighoud,Province de Youssoufia,Marrakech-Safi,zone
+MA-07-585-0509,Jdour,Province de Youssoufia,Marrakech-Safi,zone
+MA-07-585-0511,Jnane Bouih,Province de Youssoufia,Marrakech-Safi,zone
+MA-07-585-0517,Sidi Chiker,Province de Youssoufia,Marrakech-Safi,zone
+MA-07-585-0701,Atiamim,Province de Youssoufia,Marrakech-Safi,zone
+MA-07-585-0703,El Gantour,Province de Youssoufia,Marrakech-Safi,zone
+MA-07-585-0705,Esbiaat,Province de Youssoufia,Marrakech-Safi,zone
+MA-07-585-0713,Lakhoualqa,Province de Youssoufia,Marrakech-Safi,zone
+MA-07-585-0715,Ras El Ain,Province de Youssoufia,Marrakech-Safi,zone
+MA-08-201-0101,Arfoud,Province d'Errachidia,Drâa-Tafilalet,zone
+MA-08-201-0105,Errachidia,Province d'Errachidia,Drâa-Tafilalet,zone
+MA-08-201-0109,Goulmima,Province d'Errachidia,Drâa-Tafilalet,zone
+MA-08-201-0111,Jorf,Province d'Errachidia,Drâa-Tafilalet,zone
+MA-08-201-0113,Moulay Ali Cherif,Province d'Errachidia,Drâa-Tafilalet,zone
+MA-08-201-0115,Tinejdad,Province d'Errachidia,Drâa-Tafilalet,zone
+MA-08-201-0301,Aarab Sebbah Gheris,Province d'Errachidia,Drâa-Tafilalet,zone
+MA-08-201-0303,Aarab Sebbah Ziz,Province d'Errachidia,Drâa-Tafilalet,zone
+MA-08-201-0307,Es-Sifa,Province d'Errachidia,Drâa-Tafilalet,zone
+MA-08-201-0309,Fezna,Province d'Errachidia,Drâa-Tafilalet,zone
+MA-08-201-0701,Aoufous,Province d'Errachidia,Drâa-Tafilalet,zone
+MA-08-201-0703,Chorfa M'daghra,Province d'Errachidia,Drâa-Tafilalet,zone
+MA-08-201-0705,Er-Rteb,Province d'Errachidia,Drâa-Tafilalet,zone
+MA-08-201-0707,Lkheng,Province d'Errachidia,Drâa-Tafilalet,zone
+MA-08-201-1101,Bni M'hamed-Sijelmassa,Province d'Errachidia,Drâa-Tafilalet,zone
+MA-08-201-1105,Es-Sfalat,Province d'Errachidia,Drâa-Tafilalet,zone
+MA-08-201-1109,Sidi Ali,Province d'Errachidia,Drâa-Tafilalet,zone
+MA-08-201-1307,Gheris El Ouloui,Province d'Errachidia,Drâa-Tafilalet,zone
+MA-08-201-1309,Gheris Es-Soufli,Province d'Errachidia,Drâa-Tafilalet,zone
+MA-08-201-1313,Tadighoust,Province d'Errachidia,Drâa-Tafilalet,zone
+MA-08-201-1501,Aghbalou-N'kerdous,Province d'Errachidia,Drâa-Tafilalet,zone
+MA-08-201-1503,Ferkla El Oulia,Province d'Errachidia,Drâa-Tafilalet,zone
+MA-08-201-1505,Ferkla Es-Soufla,Province d'Errachidia,Drâa-Tafilalet,zone
+MA-08-201-1511,Melaab,Province d'Errachidia,Drâa-Tafilalet,zone
+MA-08-363-0103,Midelt,Province de Midelt,Drâa-Tafilalet,zone
+MA-08-363-0107,Er-Rich,Province de Midelt,Drâa-Tafilalet,zone
+MA-08-363-0115,Boumia,Province de Midelt,Drâa-Tafilalet,zone
+MA-08-363-0501,Aghbalou,Province de Midelt,Drâa-Tafilalet,zone
+MA-08-363-0521,Sidi Yahia Ou Youssef,Province de Midelt,Drâa-Tafilalet,zone
+MA-08-363-0523,Tanourdi,Province de Midelt,Drâa-Tafilalet,zone
+MA-08-363-0525,Tizi N'ghachou,Province de Midelt,Drâa-Tafilalet,zone
+MA-08-363-0705,Ait Ayach,Province de Midelt,Drâa-Tafilalet,zone
+MA-08-363-0707,Ait Ben Yacoub,Province de Midelt,Drâa-Tafilalet,zone
+MA-08-363-0711,Amersid,Province de Midelt,Drâa-Tafilalet,zone
+MA-08-363-0717,Itzer,Province de Midelt,Drâa-Tafilalet,zone
+MA-08-363-0719,Mibladen,Province de Midelt,Drâa-Tafilalet,zone
+MA-08-363-0729,Zaida,Province de Midelt,Drâa-Tafilalet,zone
+MA-08-363-0901,En-Nzala,Province de Midelt,Drâa-Tafilalet,zone
+MA-08-363-0905,Guers Tiaallaline,Province de Midelt,Drâa-Tafilalet,zone
+MA-08-363-0909,M'zizel,Province de Midelt,Drâa-Tafilalet,zone
+MA-08-363-0911,Sidi Aayad,Province de Midelt,Drâa-Tafilalet,zone
+MA-08-363-0913,Zaouiat Sidi Hamza,Province de Midelt,Drâa-Tafilalet,zone
+MA-08-363-1501,Ait Yahya,Province de Midelt,Drâa-Tafilalet,zone
+MA-08-363-1503,Amouguer,Province de Midelt,Drâa-Tafilalet,zone
+MA-08-363-1505,Bou-Azmou,Province de Midelt,Drâa-Tafilalet,zone
+MA-08-363-1507,Imilchil,Province de Midelt,Drâa-Tafilalet,zone
+MA-08-363-1703,Agoudim,Province de Midelt,Drâa-Tafilalet,zone
+MA-08-363-1713,Anemzi,Province de Midelt,Drâa-Tafilalet,zone
+MA-08-363-1727,Tounfite,Province de Midelt,Drâa-Tafilalet,table8/base
+MA-08-401-0107,Ouarzazate,Province d'Ouarzazate,Drâa-Tafilalet,zone
+MA-08-401-0109,Taznakht,Province d'Ouarzazate,Drâa-Tafilalet,zone
+MA-08-401-0301,Ait Zineb,Province d'Ouarzazate,Drâa-Tafilalet,zone
+MA-08-401-0303,Amerzgane,Province d'Ouarzazate,Drâa-Tafilalet,zone
+MA-08-401-0305,Iznaguen,Province d'Ouarzazate,Drâa-Tafilalet,zone
+MA-08-401-0307,Ighrem N'ougdal,Province d'Ouarzazate,Drâa-Tafilalet,zone
+MA-08-401-0309,Khouzama,Province d'Ouarzazate,Drâa-Tafilalet,zone
+MA-08-401-0311,Ouisselsate,Province d'Ouarzazate,Drâa-Tafilalet,zone
+MA-08-401-0313,Siroua,Province d'Ouarzazate,Drâa-Tafilalet,zone
+MA-08-401-0315,Telouet,Province d'Ouarzazate,Drâa-Tafilalet,zone
+MA-08-401-0317,Tidili,Province d'Ouarzazate,Drâa-Tafilalet,zone
+MA-08-401-0701,Ghassate,Province d'Ouarzazate,Drâa-Tafilalet,zone
+MA-08-401-0703,Idelsane,Province d'Ouarzazate,Drâa-Tafilalet,zone
+MA-08-401-0705,Imi-N'oulaoune,Province d'Ouarzazate,Drâa-Tafilalet,zone
+MA-08-401-0707,Skoura Ahl El Oust,Province d'Ouarzazate,Drâa-Tafilalet,zone
+MA-08-401-0709,Tarmigt,Province d'Ouarzazate,Drâa-Tafilalet,zone
+MA-08-401-0711,Toundoute,Province d'Ouarzazate,Drâa-Tafilalet,zone
+MA-08-577-0103,Boumalne-Dades,Province de Tinghir,Drâa-Tafilalet,zone
+MA-08-577-0105,Kalâat M'gouna,Province de Tinghir,Drâa-Tafilalet,table8/base
+MA-08-577-0111,Tinghir,Province de Tinghir,Drâa-Tafilalet,zone
+MA-08-577-0205,Alnif,Province de Tinghir,Drâa-Tafilalet,zone
+MA-08-577-0211,H'ssyia,Province de Tinghir,Drâa-Tafilalet,zone
+MA-08-577-0221,M'ssici,Province de Tinghir,Drâa-Tafilalet,zone
+MA-08-577-0301,Ait Hani,Province de Tinghir,Drâa-Tafilalet,zone
+MA-08-577-0305,Assoul,Province de Tinghir,Drâa-Tafilalet,zone
+MA-08-577-0507,Ait Sedrate Jebel Soufla,Province de Tinghir,Drâa-Tafilalet,zone
+MA-08-577-0513,Ait Youl,Province de Tinghir,Drâa-Tafilalet,zone
+MA-08-577-0517,Ikniouen,Province de Tinghir,Drâa-Tafilalet,zone
+MA-08-577-0521,M'semrir,Province de Tinghir,Drâa-Tafilalet,zone
+MA-08-577-0529,Tilmi,Province de Tinghir,Drâa-Tafilalet,zone
+MA-08-577-0701,Ait El Farsi,Province de Tinghir,Drâa-Tafilalet,zone
+MA-08-577-0719,Imider,Province de Tinghir,Drâa-Tafilalet,table8/base
+MA-08-577-0723,Ouaklim,Province de Tinghir,Drâa-Tafilalet,zone
+MA-08-577-0727,Taghzoute N'ait Atta,Province de Tinghir,Drâa-Tafilalet,zone
+MA-08-577-0731,Toudgha El Oulia,Province de Tinghir,Drâa-Tafilalet,zone
+MA-08-577-0733,Toudgha Essoufla,Province de Tinghir,Drâa-Tafilalet,zone
+MA-08-577-0903,Ait Ouassif,Province de Tinghir,Drâa-Tafilalet,zone
+MA-08-577-0909,Ait Sedrate Sahl Charkia,Province de Tinghir,Drâa-Tafilalet,zone
+MA-08-577-0911,Ait Sedrate Sahl El-Gharbia,Province de Tinghir,Drâa-Tafilalet,zone
+MA-08-577-0915,Ighil N'oumgoun,Province de Tinghir,Drâa-Tafilalet,zone
+MA-08-577-0925,Souk Lakhmis Dades,Province de Tinghir,Drâa-Tafilalet,zone
+MA-08-587-0101,Agdz,Province de Zagora,Drâa-Tafilalet,zone
+MA-08-587-0113,Zagora,Province de Zagora,Drâa-Tafilalet,zone
+MA-08-587-0301,Afella N'dra,Province de Zagora,Drâa-Tafilalet,zone
+MA-08-587-0303,Afra,Province de Zagora,Drâa-Tafilalet,zone
+MA-08-587-0321,Mezguita,Province de Zagora,Drâa-Tafilalet,zone
+MA-08-587-0327,Oulad Yahia Lagraire,Province de Zagora,Drâa-Tafilalet,zone
+MA-08-587-0337,Tamezmoute,Province de Zagora,Drâa-Tafilalet,zone
+MA-08-587-0339,Tansifte,Province de Zagora,Drâa-Tafilalet,zone
+MA-08-587-0709,Bleida,Province de Zagora,Drâa-Tafilalet,zone
+MA-08-587-0711,Bni Zoli,Province de Zagora,Drâa-Tafilalet,zone
+MA-08-587-0713,Bouzeroual,Province de Zagora,Drâa-Tafilalet,zone
+MA-08-587-0715,Errouha,Province de Zagora,Drâa-Tafilalet,zone
+MA-08-587-0729,Taftechna,Province de Zagora,Drâa-Tafilalet,zone
+MA-08-587-0743,Ternata,Province de Zagora,Drâa-Tafilalet,zone
+MA-08-587-0745,Tinzouline,Province de Zagora,Drâa-Tafilalet,zone
+MA-08-587-0917,Fezouata,Province de Zagora,Drâa-Tafilalet,zone
+MA-08-587-0919,Ktaoua,Province de Zagora,Drâa-Tafilalet,zone
+MA-08-587-0923,M'hamid El Ghizlane,Province de Zagora,Drâa-Tafilalet,zone
+MA-08-587-0933,Tagounite,Province de Zagora,Drâa-Tafilalet,zone
+MA-08-587-0935,Tamegroute,Province de Zagora,Drâa-Tafilalet,zone
+MA-08-587-1105,Ait Boudaoud,Province de Zagora,Drâa-Tafilalet,zone
+MA-08-587-1107,Ait Ouallal,Province de Zagora,Drâa-Tafilalet,zone
+MA-08-587-1125,N'kob,Province de Zagora,Drâa-Tafilalet,zone
+MA-08-587-1131,Taghbalte,Province de Zagora,Drâa-Tafilalet,zone
+MA-08-587-1141,Tazarine,Province de Zagora,Drâa-Tafilalet,zone
+MA-09-001-0101,Agadir,Préfecture d'Agadir-Ida-Ou-Tanane,Souss-Massa,zone
+MA-09-001-0501,Amskroud,Préfecture d'Agadir-Ida-Ou-Tanane,Souss-Massa,zone
+MA-09-001-0509,Drargua,Préfecture d'Agadir-Ida-Ou-Tanane,Souss-Massa,table8/base
+MA-09-001-0511,Idmine,Préfecture d'Agadir-Ida-Ou-Tanane,Souss-Massa,zone
+MA-09-001-0703,Aourir,Préfecture d'Agadir-Ida-Ou-Tanane,Souss-Massa,zone
+MA-09-001-0705,Aqsri,Préfecture d'Agadir-Ida-Ou-Tanane,Souss-Massa,zone
+MA-09-001-0707,Aziar,Préfecture d'Agadir-Ida-Ou-Tanane,Souss-Massa,zone
+MA-09-001-0713,Imouzzer,Préfecture d'Agadir-Ida-Ou-Tanane,Souss-Massa,table8/base
+MA-09-001-0715,Imsouane,Préfecture d'Agadir-Ida-Ou-Tanane,Souss-Massa,zone
+MA-09-001-0721,Tadrart,Préfecture d'Agadir-Ida-Ou-Tanane,Souss-Massa,zone
+MA-09-001-0723,Taghazout,Préfecture d'Agadir-Ida-Ou-Tanane,Souss-Massa,zone
+MA-09-001-0725,Tamri,Préfecture d'Agadir-Ida-Ou-Tanane,Souss-Massa,zone
+MA-09-001-0729,Tiqqi,Préfecture d'Agadir-Ida-Ou-Tanane,Souss-Massa,zone
+MA-09-163-0101,Ait Amira,Province de Chtouka-Aït Baha,Souss-Massa,zone
+MA-09-163-0103,Ait Baha,Province de Chtouka-Aït Baha,Souss-Massa,zone
+MA-09-163-0111,Biougra,Province de Chtouka-Aït Baha,Souss-Massa,zone
+MA-09-163-0127,Sidi Bibi,Province de Chtouka-Aït Baha,Souss-Massa,zone
+MA-09-163-0305,Ait Mzal,Province de Chtouka-Aït Baha,Souss-Massa,zone
+MA-09-163-0307,Ait Ouadrim,Province de Chtouka-Aït Baha,Souss-Massa,zone
+MA-09-163-0309,Aouguenz,Province de Chtouka-Aït Baha,Souss-Massa,zone
+MA-09-163-0313,Hilala,Province de Chtouka-Aït Baha,Souss-Massa,zone
+MA-09-163-0315,Ida-Ougnidif,Province de Chtouka-Aït Baha,Souss-Massa,zone
+MA-09-163-0325,Sidi Abdallah El Bouchouari,Province de Chtouka-Aït Baha,Souss-Massa,zone
+MA-09-163-0333,Tanalt,Province de Chtouka-Aït Baha,Souss-Massa,zone
+MA-09-163-0335,Targua-Ntouchka,Province de Chtouka-Aït Baha,Souss-Massa,zone
+MA-09-163-0337,Tassegdelt,Province de Chtouka-Aït Baha,Souss-Massa,zone
+MA-09-163-0339,Tizi Ntakoucht,Province de Chtouka-Aït Baha,Souss-Massa,zone
+MA-09-163-0503,Ait Milk,Province de Chtouka-Aït Baha,Souss-Massa,zone
+MA-09-163-0511,Belfaâ,Province de Chtouka-Aït Baha,Souss-Massa,zone
+MA-09-163-0519,Inchaden,Province de Chtouka-Aït Baha,Souss-Massa,zone
+MA-09-163-0521,Massa,Province de Chtouka-Aït Baha,Souss-Massa,zone
+MA-09-163-0531,Sidi Ouassay,Province de Chtouka-Aït Baha,Souss-Massa,zone
+MA-09-163-0717,Imi-Mqourn,Province de Chtouka-Aït Baha,Souss-Massa,zone
+MA-09-163-0723,Oued Essafa,Province de Chtouka-Aït Baha,Souss-Massa,zone
+MA-09-163-0729,Sidi Boushab,Province de Chtouka-Aït Baha,Souss-Massa,zone
+MA-09-273-0105,Ait Melloul,Préfecture d'Inezgane-Aït Melloul,Souss-Massa,zone
+MA-09-273-0113,Dcheira El Jihadia,Préfecture d'Inezgane-Aït Melloul,Souss-Massa,zone
+MA-09-273-0115,Inezgane,Préfecture d'Inezgane-Aït Melloul,Souss-Massa,zone
+MA-09-273-0117,Lqliaa,Préfecture d'Inezgane-Aït Melloul,Souss-Massa,zone
+MA-09-273-0519,Oulad Dahou,Préfecture d'Inezgane-Aït Melloul,Souss-Massa,zone
+MA-09-273-0527,Temsia,Préfecture d'Inezgane-Aït Melloul,Souss-Massa,zone
+MA-09-541-0101,Ait Iaaza,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0102,Aoulouz,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0103,El Guerdane,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0105,Irherm,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0107,Oulad Berhil,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0109,Oulad Teima,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0111,Taliouine,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0113,Taroudannt,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0301,Adar,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0303,Ait Abdallah,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0305,Amalou,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0307,Azaghar N'irs,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0309,Imaouen,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0311,Imi N'tayart,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0313,Nihit,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0315,Oualqadi,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0317,Sidi Boaal,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0319,Sidi Mzal,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0321,Tabia,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0323,Tataoute,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0325,Tindine,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0327,Tisfane,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0329,Toufelaazt,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0331,Toumliline,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0409,Arazane,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0413,El Faid,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0417,Ida Ou Gailal,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0421,Ida-Ougoummad,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0423,Igli,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0425,Igoudar Mnabha,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0429,Lamhara,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0433,Oulad Aissa,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0435,Ouneine,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0439,Sidi Abdellah Ou Said,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0447,Sidi Ouaaziz,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0449,Tafingoult,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0453,Talgjount,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0459,Tigouga,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0461,Tinzart,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0467,Tizi N'test,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0469,Toughmart,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0501,Ahl Ramel,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0505,Assads,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0511,El Koudia El Beida,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0517,Lagfifat,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0519,Lakhnafif,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0521,Lamhadi,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0523,Machraa El Ain,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0525,Sidi Ahmed Ou Amar,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0527,Sidi Boumoussa,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0533,Tidsi-Nissendalene,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0701,Agadir Melloul,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0703,Ahl Tifnoute,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0705,Askaouen,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0707,Assaisse,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0709,Assaki,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0711,Azrar,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0713,Iguidi,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0715,Sidi Hsaine,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0717,Taouyalte,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0719,Tassousfi,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0721,Tizgzaouine,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0723,Toubkal,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0725,Zagmouzen,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0737,Ouzioua,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0765,Tisrasse,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0903,Ait Igas,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0905,Ait Makhlouf,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0911,Bounrar,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0915,Freija,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0927,Imoulass,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0941,Sidi Ahmed Ou Abdallah,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0943,Sidi Borja,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0945,Sidi Dahmane,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0951,Tafraouten,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0955,Tamaloukte,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0957,Tazemmourt,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-0963,Tiout,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-1101,Ahmar Laglalcha,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-1103,Argana,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-1107,Bigoudine,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-1109,Eddir,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-1113,Imilmaiss,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-1115,Issen,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-1119,Ida Ou Moumen,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-1129,Sidi Moussa Lhamri,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-1131,Lamnizla,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-1133,Talmakante,Province de Taroudannt,Souss-Massa,zone
+MA-09-541-1171,Zaouia Sidi Tahar,Province de Taroudannt,Souss-Massa,zone
+MA-09-551-0101,Akka,Province de Tata,Souss-Massa,zone
+MA-09-551-0103,Fam El Hisn,Province de Tata,Souss-Massa,zone
+MA-09-551-0105,Foum Zguid,Province de Tata,Souss-Massa,zone
+MA-09-551-0107,Tata,Province de Tata,Souss-Massa,zone
+MA-09-551-0301,Ait Ouabelli,Province de Tata,Souss-Massa,zone
+MA-09-551-0303,Kasbat Sidi Abdellah Ben M'barek,Province de Tata,Souss-Massa,zone
+MA-09-551-0305,Tamanarte,Province de Tata,Souss-Massa,zone
+MA-09-551-0307,Tizounine,Province de Tata,Souss-Massa,zone
+MA-09-551-0501,Aguinane,Province de Tata,Souss-Massa,zone
+MA-09-551-0503,Akka-Ighane,Province de Tata,Souss-Massa,zone
+MA-09-551-0505,Allougoum,Province de Tata,Souss-Massa,zone
+MA-09-551-0507,Ibn Yacoub,Province de Tata,Souss-Massa,zone
+MA-09-551-0509,Tissint,Province de Tata,Souss-Massa,zone
+MA-09-551-0701,Adis,Province de Tata,Souss-Massa,zone
+MA-09-551-0703,Issafen,Province de Tata,Souss-Massa,zone
+MA-09-551-0705,Oum El Guerdane,Province de Tata,Souss-Massa,zone
+MA-09-551-0707,Tagmout,Province de Tata,Souss-Massa,zone
+MA-09-551-0709,Tigzmerte,Province de Tata,Souss-Massa,zone
+MA-09-551-0711,Tizaghte,Province de Tata,Souss-Massa,zone
+MA-09-581-0105,Tafraout,Province de Tiznit,Souss-Massa,zone
+MA-09-581-0107,Tiznit,Province de Tiznit,Souss-Massa,zone
+MA-09-581-0301,Ait Issafen,Province de Tiznit,Souss-Massa,zone
+MA-09-581-0303,Anzi,Province de Tiznit,Souss-Massa,zone
+MA-09-581-0305,Arbaa Ait Ahmed,Province de Tiznit,Souss-Massa,zone
+MA-09-581-0307,Ida Ou Gougmar,Province de Tiznit,Souss-Massa,zone
+MA-09-581-0309,Sidi Ahmed Ou Moussa,Province de Tiznit,Souss-Massa,zone
+MA-09-581-0311,Tafraout El Mouloud,Province de Tiznit,Souss-Massa,zone
+MA-09-581-0313,Tighmi,Province de Tiznit,Souss-Massa,zone
+MA-09-581-0315,Tizoughrane,Province de Tiznit,Souss-Massa,zone
+MA-09-581-0317,Tnine Aday,Province de Tiznit,Souss-Massa,zone
+MA-09-581-0901,Afella Ighir,Province de Tiznit,Souss-Massa,zone
+MA-09-581-0903,Ait Ouafqa,Province de Tiznit,Souss-Massa,zone
+MA-09-581-0905,Ammelne,Province de Tiznit,Souss-Massa,zone
+MA-09-581-0907,Irigh N'tahala,Province de Tiznit,Souss-Massa,zone
+MA-09-581-0909,Tarsouat,Province de Tiznit,Souss-Massa,zone
+MA-09-581-0911,Tassrirt,Province de Tiznit,Souss-Massa,zone
+MA-09-581-1101,Arbaa Rasmouka,Province de Tiznit,Souss-Massa,zone
+MA-09-581-1103,Arbaa Sahel,Province de Tiznit,Souss-Massa,zone
+MA-09-581-1105,Bounaamane,Province de Tiznit,Souss-Massa,zone
+MA-09-581-1107,El Maader El Kabir,Province de Tiznit,Souss-Massa,zone
+MA-09-581-1109,Ouijjane,Province de Tiznit,Souss-Massa,zone
+MA-09-581-1111,Reggada,Province de Tiznit,Souss-Massa,zone
+MA-09-581-1113,Sidi Bouabdelli,Province de Tiznit,Souss-Massa,zone
+MA-09-581-1115,Tnine Aglou,Province de Tiznit,Souss-Massa,zone
+MA-10-261-0101,Bouizakarne,Province de Guelmim,Guelmim-Oued Noun,zone
+MA-10-261-0103,Guelmim,Province de Guelmim,Guelmim-Oued Noun,table8/base
+MA-10-261-0301,Aday,Province de Guelmim,Guelmim-Oued Noun,zone
+MA-10-261-0303,Ait Boufoulen,Province de Guelmim,Guelmim-Oued Noun,zone
+MA-10-261-0305,Amtdi,Province de Guelmim,Guelmim-Oued Noun,zone
+MA-10-261-0307,Ifrane Atlas Saghir,Province de Guelmim,Guelmim-Oued Noun,zone
+MA-10-261-0309,Tagante,Province de Guelmim,Guelmim-Oued Noun,zone
+MA-10-261-0311,Taghjijt,Province de Guelmim,Guelmim-Oued Noun,zone
+MA-10-261-0313,Timoulay,Province de Guelmim,Guelmim-Oued Noun,zone
+MA-10-261-0505,Asrir,Province de Guelmim,Guelmim-Oued Noun,zone
+MA-10-261-0701,Abaynou,Province de Guelmim,Guelmim-Oued Noun,zone
+MA-10-261-0713,Laqsabi Tagoust,Province de Guelmim,Guelmim-Oued Noun,zone
+MA-10-261-0717,Taliouine Assaka,Province de Guelmim,Guelmim-Oued Noun,zone
+MA-10-261-0719,Targa Wassay,Province de Guelmim,Guelmim-Oued Noun,table8/base
+MA-10-473-0101,Lakhsas,Province de Sidi Ifni,Guelmim-Oued Noun,zone
+MA-10-473-0103,Sidi Ifni,Province de Sidi Ifni,Guelmim-Oued Noun,zone
+MA-10-473-0107,Mirleft,Province de Sidi Ifni,Guelmim-Oued Noun,zone
+MA-10-473-0501,Arbaa Ait Abdellah,Province de Sidi Ifni,Guelmim-Oued Noun,zone
+MA-10-473-0503,Imi-N'fast,Province de Sidi Ifni,Guelmim-Oued Noun,zone
+MA-10-473-0505,Mesti,Province de Sidi Ifni,Guelmim-Oued Noun,zone
+MA-10-473-0509,Sbouya,Province de Sidi Ifni,Guelmim-Oued Noun,zone
+MA-10-473-0511,Tangarfa,Province de Sidi Ifni,Guelmim-Oued Noun,zone
+MA-10-473-0513,Tioughza,Province de Sidi Ifni,Guelmim-Oued Noun,zone
+MA-10-473-0515,Tnine Amellou,Province de Sidi Ifni,Guelmim-Oued Noun,zone
+MA-10-473-0701,Ait Erkha,Province de Sidi Ifni,Guelmim-Oued Noun,zone
+MA-10-473-0703,Anfeg,Province de Sidi Ifni,Guelmim-Oued Noun,zone
+MA-10-473-0705,Boutrouch,Province de Sidi Ifni,Guelmim-Oued Noun,zone
+MA-10-473-0707,Ibdar,Province de Sidi Ifni,Guelmim-Oued Noun,zone
+MA-10-473-0709,Sebt Ennabour,Province de Sidi Ifni,Guelmim-Oued Noun,zone
+MA-10-473-0711,Sidi Abdellah Ou Belaid,Province de Sidi Ifni,Guelmim-Oued Noun,zone
+MA-10-473-0713,Sidi H'saine Ou Ali,Province de Sidi Ifni,Guelmim-Oued Noun,zone
+MA-10-473-0715,Sidi M'bark,Province de Sidi Ifni,Guelmim-Oued Noun,zone
+MA-10-473-0717,Tighirt,Province de Sidi Ifni,Guelmim-Oued Noun,zone

@@ -35,17 +35,60 @@ by outline source and id.
 
 ## Data access
 
-| Zip file | Content | Licence |
+| File | Content | Licence |
 |---|---|---|
 | `main.zip`, `zone_frame.zip`, `zone_inputs.zip`, `zone_place.zip` | per-building results for every building of the study zone, keyed by `source` and `id`; the fixed inputs of the frame and placement steps (model files, villa parameters, storey parameters, home-score fits); wall and occupancy labels and the held-out test sets | CC BY-NC 4.0 |
 | `odbl.zip` (folder `odbl/`) | the outlines that GlobalBuildingAtlas takes from OpenStreetMap and Microsoft, with their area, perimeter, shape and centre point; OpenStreetMap tags and values; the medina layer (OpenStreetMap outlines and wall rings, and outlines drawn by the authors) | ODbL 1.0 |
 | `google.zip` (folder `google/`) | the Google Open Buildings outlines used | CC BY 4.0 |
+| `buildings_<code>_<province>.gpkg` (43), `buildings_<code>_<province>_odbl.gpkg` (34), `ready_files_check.csv`, `README_ready_files.md` | every building of the study zone ready to use, one file per province (see below) | CC BY-NC 4.0; Google Open Buildings outlines CC BY 4.0; `_odbl` files ODbL 1.0 |
 
 A table whose rows mix licences is split by cell: the main file keeps every row and leaves those cells empty, and the file of
 the same name in `odbl/` or `google/` holds them with their row number and building key. `docs/FILES.md` gives the licence of
 each file and lists the inputs you obtain from their providers. Not in the record: the provider data, the imagery and the image
 features, the inputs of step 3 that only serve to make the zone frames (zone keys, strata, frame preparation, mask cache), and
 the national attributes with the heights of the added tiles (they cover communes outside the study zone).
+
+### Buildings ready to use: one file per province
+
+The record also holds every building of the study zone ready to use, in one GeoPackage per province (EPSG:4326, 10 to 255 MB
+each). No code is needed:
+
+1. Find the commune in `data/communes.csv`. The first nine characters of its code give the province file: Toulal, `MA-03-061-0107`,
+   is in `buildings_MA-03-061_Meknes.gpkg`. The table `ready_files_check.csv` of the record gives the file of every commune.
+2. Download that file from the record (https://doi.org/10.5281/zenodo.24805838). If the record also holds the file of the same
+   name ending in `_odbl.gpkg`, download it as well: it holds the outlines that come from OpenStreetMap or Microsoft (ODbL 1.0),
+   which the main file cannot hold.
+3. Open the file in QGIS, or with `geopandas.read_file`. Keep one commune with the filter `"commune" = 'Toulal'`. To draw the
+   OpenStreetMap and Microsoft buildings, join the two files on `building_key`.
+
+Each row is one outline: commune, province and region; building type and its name; wall material group (earthen or stone,
+concrete, other); storeys; homes (census dwellings placed in the building); code level; GlobalBuildingAtlas height; centre point,
+area and outline. Outlines without homes are non-residential buildings or urban outlines under 20 m², which the method does not
+count as buildings (`type_name` says which). `README_ready_files.md` in the record lists the columns and the licences: values
+CC BY-NC 4.0, Google Open Buildings outlines CC BY 4.0, GlobalBuildingAtlas outlines CC BY-NC 4.0, OpenStreetMap and Microsoft
+outlines ODbL 1.0.
+
+With an AI agent that can run Python and reach the internet, copy the text below and replace `<PLACE>` with a commune, city,
+province or region of the study zone:
+
+```text
+Get the per-building exposure data of <PLACE> (Morocco). Use Python in a new folder.
+1. Read data/communes.csv of https://github.com/yassine-allaoua/morocco-building-exposure (columns iso, commune, province,
+   region) and find the communes of <PLACE>: a city can be several communes, and some names exist in several provinces. Show me
+   the matches with their province and wait for my confirmation. If <PLACE> is not listed, it is outside the study zone: say so
+   and stop.
+2. From the record https://doi.org/10.5281/zenodo.24805838 (file list: https://zenodo.org/api/records/24805838), download for
+   each province the file buildings_<first nine characters of iso>_<province>.gpkg and, if it exists, the file of the same name
+   ending in _odbl.gpkg.
+3. Read layer buildings and keep the chosen communes (column iso). Give the rows without an outline the outline of the _odbl
+   file (layer odbl_outlines), joining on building_key. Write one GeoPackage (layer buildings) and one CSV without the outline.
+4. Tell me the licences (README_ready_files.md of the record) and how to cite the record and the article.
+```
+
+The codes in the results (types, code levels) are explained under [Codes in the data and the logs](#codes-in-the-data-and-the-logs).
+`data/communes.csv` gives the HCP commune code, the commune name of the record and the province and region names of the HCP 2024
+legal population table. For the other per-building columns (age group, the frame columns) and to re-run the code, use the zips
+above and `assemble_record.py`.
 
 ## Run the code
 

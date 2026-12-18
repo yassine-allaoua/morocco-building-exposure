@@ -108,7 +108,7 @@ def young_shares(xl, isos):
 
 
 def villa_prob(iso, p3, villa_fit):
-    """villa probability pi of an apartment-or-villa building in an urban cell (Section 3.5): f (1 - P3) where the commune's census
+    """villa probability pi of an apartment-or-villa building in an urban cell (Section 3.1.5): f (1 - P3) where the commune's census
     villa share is matched by scaling (regime f), (1 - P3) + g P3 where it is matched by raising (regime g), 1 - P3 without a census
     target (regime h); P3 = probability of three or more storeys; f, g from the villa fit table (pandas' default csv parser)"""
     T = pd.read_csv(villa_fit)
@@ -132,7 +132,7 @@ def dwelling_mult(iso, smod, st, p3, area, villa_fit, enl=False):
 
 
 def dwellings(A, villa_fit, enl=False):
-    """dwellings per building of each share row (Section 3.5): qPS + qCH dCH + qAV dAV + qMK with the class multipliers of
+    """dwellings per building of each share row (Section 3.1.5): qPS + qCH dCH + qAV dAV + qMK with the class multipliers of
     dwelling_mult; returns the dwellings and the multipliers"""
     M = dwelling_mult(A.iso.values, A.smod.values, A.storeys.values, A.p_3plus.values, A.area_piece.values, villa_fit, enl=enl)
     return A.qPS.values + A.qCH.values * M[:, 1] + A.qAV.values * M[:, 2] + A.qMK.values, M

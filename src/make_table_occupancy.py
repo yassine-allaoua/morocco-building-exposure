@@ -1,4 +1,4 @@
-"""make_table_occupancy.py - Online Resource 7, Table S7.2: home score against the labelled residential share in the occupancy test
+"""make_table_occupancy.py - Online Resource 1, Table S17: home score against the labelled residential share in the occupancy test
 set O, per group and area band, with the AUC and Brier score of each group, parsed from the written output of score_occupancy_test.py
 (data key log_occupancy); nothing typed in. Only the home-score measures are taken.
 Usage: EXPOSURE_DATA=<json> python -I -X utf8 make_table_occupancy.py <out tag> -> <out>/table_occupancy_<out tag>.md"""
@@ -28,7 +28,7 @@ for l in Path(common.data_path("log_occupancy")).read_text(encoding="utf-8").spl
     if m and grp:
         rows.append((grp, m.group(1), m.group(2), m.group(3), m.group(4), "", ""))
 assert len(head) == 3 and sum(1 for r in rows if r[1] == "all") == 3, "parse failed"
-L = ["**Table S7.2** Fresh occupancy test (set O, Section 5.4): mean home score against the labelled share of residential buildings, "
+L = ["**Table S17** Fresh occupancy test (set O, Section 4.4): mean home score against the labelled share of residential buildings, "
      "design-weighted, per group and footprint area band (m²); AUC and Brier score of the home score for each group. Brackets: 95 % stratified "
      "bootstrap intervals. \"Can't tell\" answers are left out (n = usable labels). Within a band every outline has the same weight.",
      "", "| Group | Area band | n | Mean score | Labelled share | AUC | Brier |", "|---|---|---:|---:|---:|---:|---:|"]

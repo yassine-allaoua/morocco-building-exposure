@@ -1,4 +1,4 @@
-"""zone_tally_tables.py - tables for the Online Resources from the zone tally (zone_tally.py): the parts of the code-level shares of the
+"""zone_tally_tables.py - tables from the zone tally (zone_tally.py): the parts of the code-level shares of the
 homes in concrete buildings, the counts of the code rule, the largest classes by wall group, code level and storeys, and the storeys by
 type in the 14 demonstration communes. Base: homes and the outlines that hold them.
 Usage: EXPOSURE_DATA=<json> python -I -X utf8 zone_tally_tables.py <tag>  ->  <out>/zone_tally_tables_<tag>.md   (reads <out>/zone_tally_<tag>.csv and _demo14_<tag>.csv)"""

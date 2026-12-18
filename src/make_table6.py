@@ -61,7 +61,7 @@ out = [
  "",
  "| Part | Comparison | Set | Result |",
  "|---|---|---|---|",
- f"| Commune matching (Section 3.6) | commune earthen-or-stone share (dwelling-weighted) against the census, current-stock version and building-ranking model alone | {nat[0]} development communes | mean absolute difference {float(nat[2]):.3f} against {float(s2[2]):.3f}; Spearman correlation {float(nat[1]):.3f} against {float(s2[1]):.3f} |",
+ f"| Commune matching (Section 3.1.6) | commune earthen-or-stone share (dwelling-weighted) against the census, current-stock version and building-ranking model alone | {nat[0]} development communes | mean absolute difference {float(nat[2]):.3f} against {float(s2[2]):.3f}; Spearman correlation {float(nat[1]):.3f} against {float(s2[1]):.3f} |",
  f"| | building AUC, current-stock version minus building-ranking model alone (same buildings and labels) | development / random-province / earthen-region / mountain test | {m(' / '.join(dA))} |",
  f"| Earthen-region round labels from the earthquake zone ({sizes['V2'][0] - sizes['V1'][0]}, {sizes['V2'][1] - sizes['V1'][1]} ES) | current-stock version with and without | earthen-region test (218 buildings, weighted) | AUC {m(pr[0])} {iv(pr[1], pr[2])}; log loss {m(pr[3])} {iv(pr[4], pr[5])} |",
 ]

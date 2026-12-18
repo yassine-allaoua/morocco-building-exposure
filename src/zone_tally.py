@@ -1,5 +1,5 @@
 """zone_tally.py - one pass over the age files of the 961 communes of the study zone (final placement: the 947 zone communes, key
-zone_place_out, <iso>/age; the 14 demonstration communes, base case of the Table 8 runs, key table8_place), for the Online Resources:
+zone_place_out, <iso>/age; the 14 demonstration communes, base case of the Table 8 runs, key table8_place), tallies of:
 homes and buildings with homes by type, age group, code level and storeys (the parts of the code-level shares; the counts of the code
 rule; the classes by wall group, code level and storeys; storeys by type in the demonstration communes). Read only on its inputs.
 Base = homes (and the outlines that hold them).

@@ -444,7 +444,7 @@ def _auc_pairs(p, y, g, same):
 
 
 def high_band(od):
-    """random-province test, descriptive look at the census-share bands (Online Resource 5; unweighted, all usable labels): per band
+    """random-province test, descriptive look at the census-share bands (Online Resource 1, Section S18; unweighted, all usable labels): per band
     (a) communes with their census share, labels and ES labels; (b) AUC within and between communes; (c) spread of P; (d) footprint
     area, wall answers and urban cells (GHS-SMOD >= 21) of ES and concrete labels"""
     OUT, say = _writer(None)
@@ -550,7 +550,7 @@ def _wauc2(s, y, w):
 
 
 def occupancy(od):
-    """occupancy test (Section 6.4): fresh outlines of Casablanca-Settat (rural and mixed / urban communes) and of the Rif towns, labelled
+    """occupancy test (Section 5.4): fresh outlines of Casablanca-Settat (rural and mixed / urban communes) and of the Rif towns, labelled
     by use and building count; CANT_TELL out, y = DWELLING, r = n_buildings x y; weight = N_stratum over the labelled outlines of the
     stratum. Per group: weighted AUC of the home score, weighted mean score against the labelled share, Brier, weighted total ratio of
     residential buildings (lookup / labels), per size band; stratified bootstrap 2,000, seed 20261115. Context: the same on the labels the
@@ -614,7 +614,7 @@ def occupancy(od):
 
 
 # ---------------------------------------------------------------------------------------------------------------------------------
-# Villa checks (Section 6.3, Online Resource 8): no wall label is used
+# Villa checks (Online Resource 1, Section S9): no wall label is used
 # ---------------------------------------------------------------------------------------------------------------------------------
 def census_villa_apartment():
     """census villa (V) and apartment (A) dwellings per commune (RGPH 2024): urban table columns 7 / 8 (type shares rescaled with the
@@ -660,7 +660,7 @@ def census_villa_apartment():
 
 
 def villa_close(od):
-    """closeness check (Section 6.3): per commune, the urban-cell villa share of the apartment-or-villa dwellings (sum q_AV pi over
+    """closeness check (Online Resource 1, Section S9): per commune, the urban-cell villa share of the apartment-or-villa dwellings (sum q_AV pi over
     sum q_AV d_AV, urban cells SMOD >= 21) against the census urban villa share V / (V + A), communes with both; statistic = mean
     |model - census| weighted by the census urban V + A"""
     OUT, say = _writer(None)
@@ -679,7 +679,7 @@ def villa_close(od):
 
 
 def villa_tagged(od):
-    """OSM-tagged buildings (Online Resource 8): AUC of pi, villa-type against apartment, commune-cluster bootstrap (2,000, seed
+    """OSM-tagged buildings: AUC of pi, villa-type against apartment, commune-cluster bootstrap (2,000, seed
     20261111, the same resamples for every score), within-commune AUC; fewer than 20 buildings in a class: not read (set beforehand)"""
     OUT, say = _writer(None)
     T = pd.read_parquet(data_path("heldout_villa_tagged")); T["y"] = (T.cls == "VILLA").astype(int)
@@ -731,7 +731,7 @@ def _wq(x, w, q):
 
 
 def villa_location(od):
-    """distance to the town centre (Online Resource 8): villa mass a = w q_AV pi and apartment mass b = w q_AV (1 - pi) per building;
+    """distance to the town centre: villa mass a = w q_AV pi and apartment mass b = w q_AV (1 - pi) per building;
     within-city AUC (villa farther = higher) pooled over the cities, city-cluster bootstrap (2,000, seed 20261111), split into pairs
     in one commune and across communes; per-city AUC; villa share by distance band. Three centre markers: the nearest town point in
     the city, one town point per city, the shop and office peak"""
@@ -784,7 +784,7 @@ def villa_location(od):
 
 
 def villa_reference(od):
-    """model-free reference (Online Resource 8): OSM-tagged GBA buildings of the zone in urban cells with a GBA height, centre = the
+    """model-free reference: OSM-tagged GBA buildings of the zone in urban cells with a GBA height, centre = the
     nearest OSM city or town point; within-city AUC of the distance (villa farther = higher), cities holding both classes, each pair
     counted once, city-cluster bootstrap (2,000, seed 20261111)"""
     OUT, say = _writer(None)

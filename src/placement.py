@@ -1,4 +1,4 @@
-"""placement.py - places the census dwellings of one commune in its building outlines (paper Sections 3.5-3.6).
+"""placement.py - places the census dwellings of one commune in its building outlines (paper Sections 3.2.2-3.2.3).
 
 Inputs (one commune): the outline frame with the model's class shares, storeys and home scores; the whole-number occupancy fill; the
 census targets per type; the non-residential mask; the GBA heights per outline (heights step); the apartment size S and the shop-floor

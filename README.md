@@ -149,7 +149,7 @@ start at any step:
 5. **Tables and figures.** `national_census_units.py` (census units of every commune); `shares.py --gem` (the GEM side of the
    comparison in the 961 communes, `gem_compare.csv` and `gem_compare_counts.csv`: only their GEM columns are read);
    `zone_numbers_every_building.py`, `zone_numbers_table7.py`, `gem_code_by_dwellings.py` (Table 7 and the GEM comparison on
-   every placed building); `zone_tally.py` and `zone_tally_tables.py` (Online Resource tables);
+   every placed building); `zone_tally.py` and `zone_tally_tables.py` (tallies by type, age group, code level and storeys);
    `t8_table.py`, `t9_table.py` (Tables 8 and 9); `make_table_heldout.py`, `make_table5.py`, `make_table6.py`,
    `make_table_occupancy.py`, `make_fig4_fig5.py` (held-out tables and figures); `capture_dates.py summary` (imagery dates).
 
@@ -167,7 +167,7 @@ version, and Tables 8 and 9 equal.
 Step 3, on small communes: `zone_frame_prep.py` (second pass, from the stored first-pass shards) on the tiles of three communes,
 `full_wrap.py` (the worker of `zone_attributes.py`) on one, `zone_frame.py` on six, `zone_mask.py mode=zone` (stored cache) on
 one and `zone_heights.py` on three: equal. Step 5, from the stored placements and test logs: Tables 7, 8 and 9, the held-out
-tables of `make_table_heldout.py` (Table 5 and Table S6.1), the occupancy table, Figures 4 and 5 and the Online Resource tallies:
+tables of `make_table_heldout.py` (Table 5 and Table S13), the occupancy table, Figures 4 and 5 and the zone tallies:
 equal, apart from reworded labels; `make_table5.py` and `make_table6.py` were compared on one other test configuration only
 (equal), as no stored copy of their output for the final configuration exists. Not run again: the model fits and held-out test
 fits of steps 1 and 2, the first pass of `zone_frame_prep.py`, `zone_attributes.py` as a whole, `zone_mask.py mode=cache` and the image
@@ -191,7 +191,7 @@ The modules are in `src/`.
 | Tests | `heldout_rerun.py` (+ `_tail3`), `two_stage_fresh.py`, `model_checks.py` (+ `_tail`), `eval_final.py` (+ `_tail`), `zone_fit_earthen_region.py` (+ `_tail`) | held-out tests with the final configuration: development split, random-province and earthen-region tests |
 | | `run_mountain.sh`, `mountain_scores_dump.py`, `mountain_dump_tail.py`, `score_mountain.py`, `score_mountain_run.py` | mountain test |
 | | `score_occupancy_test.py` | occupancy test |
-| | `villa_checks.py`, `heldout.py`, `shares.py` | villa checks (Section 6.3); `shares.py --gem`: GEM side of Table 7 |
+| | `villa_checks.py`, `heldout.py`, `shares.py` | villa checks (Online Resource 1, Section S9); `shares.py --gem`: GEM side of Table 7 |
 | | `gem_compare.py` | GEM exposure model shares in the covered communes, against the model's |
 | Zone frame | `zone_frame_prep.py`, `zone_lib.py` | frame outlines: Google first, GBA where Google has none; strata, hosts, isolation |
 | | `zone_attributes.py`, `full_wrap.py` | building attributes of the frame outlines |
@@ -208,7 +208,7 @@ The modules are in `src/`.
 | | `t8_common.py`, `t8_common_rules.py`, `t8_place.py`, `t8_check.py`, `run_table8.sh` | the Table 8 cases on 15 communes |
 | Outputs | `national_census_units.py` | census units of every commune |
 | | `zone_numbers_every_building.py`, `zone_numbers_table7.py`, `gem_code_by_dwellings.py` | Table 7 and the GEM comparison |
-| | `zone_tally.py`, `zone_tally_tables.py` | tables of the Online Resources |
+| | `zone_tally.py`, `zone_tally_tables.py` | tallies by type, age group, code level and storeys |
 | | `t8_table.py`, `t9_table.py` | Tables 8 and 9 |
 | | `make_table_heldout.py`, `make_table5.py`, `make_table6.py`, `make_table_occupancy.py`, `make_fig4_fig5.py`, `figure_style.py` | held-out tables and figures |
 

@@ -1,4 +1,4 @@
-"""age_code.py - building ages (young / older) and code levels of one commune's placed dwellings (paper Sections 4.4, 6.5).
+"""age_code.py - building ages (young / older) and code levels of one commune's placed dwellings (paper Sections 3.2.4, 5.5).
 
 Inputs: the placement of the commune (placement.py: placement_<iso>.parquet, _pieces.parquet, _summary.json); the outline frame (points);
 the RGPH 2024 urban housing row of the commune (young shares of villas, apartments and traditional houses); the young-house share of the

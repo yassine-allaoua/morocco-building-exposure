@@ -1,4 +1,4 @@
-"""villa_checks.py - the villa checks of Section 6.3 / Online Resource 8 with the final fit. The rows of the three villa keys
+"""villa_checks.py - the villa checks (Online Resource 1, Section S9) with the final fit. The rows of the three villa keys
 (heldout_villa_close, heldout_villa_location, heldout_villa_tagged) keep their buildings, weights, smod and area; qAV / storeys_mean /
 p_3plus are replaced by the final fit's predictions on the national sample (national_pred_final) by source + id; rows without a
 prediction (split pieces of the all-buildings frame) are dropped and counted. Then heldout.py --test villa runs on a data json that

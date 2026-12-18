@@ -1,11 +1,11 @@
-"""make_table_heldout.py - Table 5 (held-out tests of the final model) and Table S6.1 (pre-registered values beside the final ones),
+"""make_table_heldout.py - Table 5 (held-out tests of the final model) and Table S13 (pre-registered values beside the final ones),
 parsed from the written outputs of the held-out scorers; nothing typed in. Current-stock version = NATIONAL (earthen-region test: label
 set V2); building-ranking model alone = STAGE 2 ALONE. Values are copied as printed (AUC and intervals 3 decimals, log loss / Brier
 4 decimals); no re-rounding.
 Data keys (templates with {tag}): log_dev (output of model_checks.py), log_random_province (output of eval_final.py),
 log_earthen_region (output of zone_fit_earthen_region.py).
 Usage: EXPOSURE_DATA=<json> python -I -X utf8 make_table_heldout.py <out.md> <final tag> [<pre-registered tag>]
-(Table S6.1 only when the pre-registered tag is given)"""
+(Table S13 only when the pre-registered tag is given)"""
 import os, re, sys
 sys.stdout.reconfigure(encoding="utf-8")
 from pathlib import Path
@@ -55,9 +55,9 @@ for lab, fn, a, b, pre in SETS:
         out.append(f"| {rl}{'^a' if rl == 'Constant baseline' else ''} | {cell_auc(r)} | {'–' if base else cell_d(r['dauc'], r['dci'])} | {r['ll']} | "
                    f"{'–' if base else cell_d(r['dll'], r['dllci'])} | {r['brier']} |")
 out.append("\n^a A constant cannot rank buildings, so it has no AUC.\n")
-# Table S6.1: pre-registered beside final, current-stock version and building-ranking model alone (differences against the census baseline)
+# Table S13: pre-registered beside final, current-stock version and building-ranking model alone (differences against the census baseline)
 if PRE is not None:
-    out.append("\n**Table S6.1** Held-out tests as pre-registered (configuration before the final storey and dwelling rules) and re-scored "
+    out.append("\n**Table S13** Held-out tests as pre-registered (configuration before the final storey and dwelling rules) and re-scored "
                "with the final configuration (Table 5). Same buildings, labels, weights and bootstrap\n")
     out.append("| Set and predictor | AUC pre-registered | AUC final | ΔAUC vs census, pre-registered | ΔAUC vs census, final | Δ log loss vs census, pre-registered | Δ log loss vs census, final |")
     out.append("|---|---|---|---|---|---|---|")

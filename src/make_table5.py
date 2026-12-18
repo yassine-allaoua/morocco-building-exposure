@@ -1,8 +1,8 @@
-"""make_table5.py - Table 5 (compact) and Table S5.2 (full) from the written outputs, nothing typed in. The three province sets come
+"""make_table5.py - Table 5 (compact) and Table S11 (full) from the written outputs, nothing typed in. The three province sets come
 from make_table_heldout.py (run on <final tag>); the mountain test from the mountain scorer's output (data key log_mountain, a template
 with {tag}; block "test M, DESIGN WEIGHT", the stratum weight pre-registered as main).
 Usage: EXPOSURE_DATA=<json> python -I -X utf8 make_table5.py <final tag> <mountain tag> <out stem>
--> <out>/<out stem>_full.md (Table S5.2 rows) and <out>/<out stem>_compact.md (Table 5 rows)"""
+-> <out>/<out stem>_full.md (Table S11 rows) and <out>/<out stem>_compact.md (Table 5 rows)"""
 import os
 import re
 import subprocess
@@ -20,7 +20,7 @@ tmp = TR / f"_tmp_heldout_{TAG}.md"
 subprocess.run([sys.executable, "-I", "-X", "utf8", str(HERE / "make_table_heldout.py"), str(tmp), TAG], check=True, capture_output=True)
 rows = [l for l in tmp.read_text(encoding="utf-8").splitlines() if l.startswith("| ")]
 tmp.unlink()
-end = next((i for i, l in enumerate(rows) if l.startswith("| Set and predictor")), len(rows))   # Table S6.1 follows when written
+end = next((i for i, l in enumerate(rows) if l.startswith("| Set and predictor")), len(rows))   # Table S13 follows when written
 body = rows[1:end]          # header (the separator line starts "|-"), then the three sets
 assert body[0].startswith("| *Development set") and sum(l.startswith("| *") for l in body) == 3, body[:2]
 M = Path(common.data_path("log_mountain", tag=TM)).read_text(encoding="utf-8")

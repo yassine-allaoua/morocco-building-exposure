@@ -1,6 +1,6 @@
 # Per-building residential exposure of Morocco: code of the paper
 
-**[Open the map viewer](https://morocco-building-exposure.pages.dev/)**: every building of the 961 communes of the study zone, in 2D and 3D (password protected).
+**[Open the map viewer](https://morocco-building-exposure.pages.dev/)**: every building of the 961 communes of the study zone, in 2D and 3D.
 
 This repository holds the code behind the results of *From census tables to individual buildings: seismic exposure in Morocco
 using satellite imagery and artificial intelligence* (article in review; its reference is added here on publication).
